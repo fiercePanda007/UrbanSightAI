@@ -15,9 +15,14 @@ import requests
 from scipy.spatial import Voronoi
 
 from app.core.config import PROCESSED_DIR, RAW_DIR, REAL_DATA_ONLY
+from app.services.ward_metrics import (
+    estimate_blocked_network_scale,
+    score_ward_indicators,
+    summarize_ward_morphology,
+)
 
 
-DATASET_VERSION = "2.7.0"
+DATASET_VERSION = "2.8.0"
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 OVERPASS_ALT_URL = "https://overpass.kumi.systems/api/interpreter"
 DHAKA_BBOX = (23.70, 90.32, 23.90, 90.52)  # lat_min, lon_min, lat_max, lon_max
@@ -1102,6 +1107,7 @@ def _build_ward_map_layers(
                 {
                     "lat": round(center_lat, 6),
                     "lon": round(center_lon, 6),
+                    "area_km2": round(float(area), 6),
                     "size": round(float(np.clip(area * 80.0, 0.01, 1.8)), 4),
                 }
             )
@@ -1123,84 +1129,33 @@ def _build_ward_map_layers(
 def _generate_ward_tables(
     wards: list[WardPolygon],
     feature_counts: dict[int, dict[str, int]],
+    map_layers: dict[int, dict[str, Any]],
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     ward_rows: list[dict[str, Any]] = []
     indicator_rows: list[dict[str, Any]] = []
+    morphologies = {
+        ward.ward_id: summarize_ward_morphology(
+            ward.boundary,
+            map_layers.get(ward.ward_id, {}),
+            feature_counts.get(ward.ward_id, {}),
+            city_bbox=DHAKA_BBOX,
+        )
+        for ward in wards
+    }
+    score_map = score_ward_indicators(morphologies)
 
     for ward in wards:
-        feat = feature_counts[ward.ward_id]
-        area = max(ward.area_km2, 0.02)
-        road_density = feat["highway"] / area
-        residential_density = feat["residential"] / area
-        house_density = feat["house"] / area
-        water_density = (feat["water"] + feat["waterway"]) / area
-
-        population = int(
-            np.clip(
-                area * 12_500
-                + residential_density * 30
-                + road_density * 12
-                + house_density * 36,
-                12_000,
-                260_000,
-            )
-        )
-        households = max(int(population / 4.6), 1000)
-
-        green_ratio = feat["green"] / max(
-            feat["green"] + feat["residential"] + feat["highway"], 1
-        )
-        flood_risk = float(
-            np.clip(
-                (1.4 * feat["water"] + 1.6 * feat["waterway"] + 0.35 * feat["residential"])
-                / (feat["highway"] + feat["residential"] + 14),
-                0.05,
-                0.98,
-            )
-        )
-        blocked_drain = int(
-            np.clip(
-                round(feat["waterway"] * 0.22 + feat["highway"] * 0.03 + flood_risk * 9),
-                1,
-                180,
-            )
-        )
-        green_deficit = float(np.clip(1.0 - green_ratio, 0.03, 0.98))
-        informal_area = float(
-            np.clip(
-                7.0
-                + flood_risk * 44.0
-                + green_deficit * 20.0
-                + min(blocked_drain, 120) * 0.09
-                + min(water_density, 30) * 0.3,
-                4.0,
-                82.0,
-            )
-        )
-        exposed_population = int(
-            population
-            * np.clip(flood_risk * 0.58 + (informal_area / 100.0) * 0.28, 0.06, 0.92)
-        )
-        sdg11_score = float(
-            np.clip(
-                92.0
-                - informal_area * 0.34
-                - flood_risk * 26.0
-                - green_deficit * 21.0
-                - blocked_drain * 0.11,
-                18.0,
-                91.0,
-            )
-        )
+        morphology = morphologies[ward.ward_id]
+        score = score_map[ward.ward_id]
 
         ward_rows.append(
             {
                 "id": ward.ward_id,
                 "code": ward.code,
                 "name": ward.name,
-                "area_km2": round(area, 3),
-                "population": population,
-                "households": households,
+                "area_km2": round(morphology.area_km2, 3),
+                "population": morphology.population,
+                "households": morphology.households,
                 "bbox_json": json.dumps(ward.boundary),
             }
         )
@@ -1208,12 +1163,12 @@ def _generate_ward_tables(
         indicator_rows.append(
             {
                 "ward_id": ward.ward_id,
-                "informal_area_pct": round(informal_area, 2),
-                "blocked_drain_count": blocked_drain,
-                "green_deficit_index": round(green_deficit, 4),
-                "flood_risk_index": round(flood_risk, 4),
-                "sdg11_score": round(sdg11_score, 2),
-                "exposed_population": exposed_population,
+                "informal_area_pct": score.informal_area_pct,
+                "blocked_drain_count": score.blocked_drain_count,
+                "green_deficit_index": score.green_deficit_index,
+                "flood_risk_index": score.flood_risk_index,
+                "sdg11_score": score.sdg11_score,
+                "exposed_population": score.exposed_population,
             }
         )
 
@@ -1420,6 +1375,8 @@ def _generate_monitoring_training_data(
     wards_df: pd.DataFrame,
     indicators_df: pd.DataFrame,
     map_layers: dict[int, dict[str, Any]],
+    feature_counts: dict[int, dict[str, int]],
+    ward_boundaries: dict[int, list[list[float]]],
     rng: np.random.Generator,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     indicators_map = indicators_df.set_index("ward_id").to_dict(orient="index")
@@ -1432,14 +1389,28 @@ def _generate_monitoring_training_data(
         ward_layers = map_layers.get(ward_id, {})
         drains = ward_layers.get("drains", []) if isinstance(ward_layers, dict) else []
         waters = ward_layers.get("waterbodies", []) if isinstance(ward_layers, dict) else []
+        rivers = ward_layers.get("rivers", []) if isinstance(ward_layers, dict) else []
         houses = ward_layers.get("houses", []) if isinstance(ward_layers, dict) else []
         indicator = indicators_map[ward_id]
         flood_risk = float(indicator["flood_risk_index"])
-        blocked_ratio = float(indicator["blocked_drain_count"]) / max(float(len(drains)), 1.0)
+        green_deficit = float(indicator["green_deficit_index"])
+        morphology = summarize_ward_morphology(
+            ward_boundaries.get(ward_id, []),
+            ward_layers if isinstance(ward_layers, dict) else {},
+            feature_counts.get(ward_id, {}),
+            city_bbox=DHAKA_BBOX,
+        )
+        blocked_ratio = float(
+            np.clip(
+                float(indicator["blocked_drain_count"]) / max(estimate_blocked_network_scale(morphology), 1.0),
+                0.0,
+                1.0,
+            )
+        )
 
         water_points = [
             _line_midpoint(path)
-            for path in waters
+            for path in [*waters, *rivers]
             if isinstance(path, list) and len(path) >= 2
         ]
         if not water_points:
@@ -1515,7 +1486,7 @@ def _generate_monitoring_training_data(
             drain_blocked_rate = float(np.clip(blocked_ratio, 0.02, 0.92))
 
         flood_candidates: list[tuple[float, float]] = []
-        for path in waters[:90]:
+        for path in [*waters[:90], *rivers[:90]]:
             if isinstance(path, list) and path:
                 flood_candidates.append(_line_midpoint(path))
         for path in drains[:120]:
@@ -1528,31 +1499,47 @@ def _generate_monitoring_training_data(
             near_water_dist = float(
                 min(abs(lat - w_lat) + abs(lon - w_lon) for w_lat, w_lon in water_points)
             )
-            water_proximity = float(np.clip(1.0 - near_water_dist / 0.07, 0.0, 1.0))
-            impervious_surface = float(np.clip(_nearby_house_density(houses, lat, lon, radius=0.0032) / 34.0, 0, 1))
-            drainage_congestion = float(
-                np.clip(drain_blocked_rate + rng.normal(0.0, 0.06) + (idx % 5) * 0.015, 0.0, 1.0)
-            )
-            elevation_proxy = float(np.clip(0.75 - (lat % 0.03) * 11.5 + rng.normal(0, 0.08), 0.05, 0.95))
-            rainfall_sensor_mm = float(np.clip(rng.normal(18 + flood_risk * 92, 14), 0.0, 140.0))
-            citizen_flood_pressure = float(
-                np.clip(rng.normal(0.24 + flood_risk * 0.45, 0.16), 0.0, 1.0)
-            )
-
-            target = float(
+            water_proximity = float(np.clip(1.0 - near_water_dist / 0.085, 0.0, 1.0))
+            impervious_surface = float(
                 np.clip(
-                    0.08
-                    + water_proximity * 0.36
-                    + drainage_congestion * 0.24
-                    + impervious_surface * 0.19
-                    + (1.0 - elevation_proxy) * 0.12
-                    + (rainfall_sensor_mm / 140.0) * 0.17
-                    + citizen_flood_pressure * 0.15
-                    + rng.normal(0.0, 0.05),
-                    0.01,
-                    0.99,
+                    _nearby_house_density(houses, lat, lon, radius=0.0032) / 36.0
+                    + min(morphology.house_footprint_km2 / max(morphology.area_km2, 0.02), 0.25) * 0.8,
+                    0.0,
+                    1.0,
                 )
             )
+            drainage_congestion = float(
+                np.clip(
+                    0.58 * blocked_ratio
+                    + 0.26 * drain_blocked_rate
+                    + rng.normal(0.0, 0.05)
+                    + (idx % 5) * 0.01,
+                    0.0,
+                    1.0,
+                )
+            )
+            lat_position = (lat - DHAKA_BBOX[0]) / max(DHAKA_BBOX[2] - DHAKA_BBOX[0], 1e-6)
+            lon_position = (lon - DHAKA_BBOX[1]) / max(DHAKA_BBOX[3] - DHAKA_BBOX[1], 1e-6)
+            lowland_signal = 0.62 * (1.0 - lat_position) + 0.38 * lon_position
+            elevation_proxy = float(np.clip(0.88 - lowland_signal * 0.55 + rng.normal(0, 0.05), 0.05, 0.95))
+            rainfall_sensor_mm = float(np.clip(rng.normal(12 + flood_risk * 74, 18), 0.0, 140.0))
+            citizen_flood_pressure = float(
+                np.clip(rng.normal(0.16 + flood_risk * 0.35 + blocked_ratio * 0.16, 0.14), 0.0, 1.0)
+            )
+
+            latent = (
+                -3.1
+                + water_proximity * 1.05
+                + drainage_congestion * 1.00
+                + impervious_surface * 0.82
+                + (1.0 - elevation_proxy) * 0.80
+                + (rainfall_sensor_mm / 140.0) * 0.84
+                + citizen_flood_pressure * 0.72
+                + flood_risk * 1.15
+                + green_deficit * 0.52
+                + rng.normal(0.0, 0.22)
+            )
+            target = float(np.clip(1.0 / (1.0 + np.exp(-latent)), 0.01, 0.99))
             flood_rows.append(
                 {
                     "ward_id": ward_id,
@@ -1732,12 +1719,14 @@ def prepare_datasets(processed_dir: Path = PROCESSED_DIR, raw_dir: Path = RAW_DI
     feature_counts = _count_features_by_ward(osm_elements, wards)
     map_layers = _build_ward_map_layers(osm_elements, wards)
 
-    wards_df, indicators_df = _generate_ward_tables(wards, feature_counts)
+    wards_df, indicators_df = _generate_ward_tables(wards, feature_counts, map_layers)
     interventions_df = _generate_interventions(wards_df, indicators_df, feature_counts, rng)
     drain_train_df, flood_train_df = _generate_monitoring_training_data(
         wards_df=wards_df,
         indicators_df=indicators_df,
         map_layers=map_layers,
+        feature_counts=feature_counts,
+        ward_boundaries={ward.ward_id: ward.boundary for ward in wards},
         rng=rng,
     )
     ward_ids = wards_df["id"].astype(int).tolist()

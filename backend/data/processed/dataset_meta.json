@@ -1,6 +1,6 @@
 {
-  "dataset_version": "2.7.0",
-  "generated_at_utc": "2026-03-11T19:11:23.359052+00:00",
+  "dataset_version": "2.8.0",
+  "generated_at_utc": "2026-03-12T11:40:33.682120+00:00",
   "boundary_source": "hdx_codab_admin4_points_voronoi",
   "map_source": "openstreetmap_overpass_api",
   "real_data_only": true,
@@ -16,5 +16,5 @@
     "parks": 533
   },
   "drain_training_rows": 5671,
-  "flood_training_rows": 2368
+  "flood_training_rows": 2720
 }

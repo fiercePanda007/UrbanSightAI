@@ -51,6 +51,13 @@ from app.services.audit import list_audit_events, log_audit_event
 from app.services.model_hub import MODEL_HUB
 from app.services.public_data import fetch_open_meteo_current
 from app.services.scenario import build_counterfactuals, simulate_policy_scenario
+from app.services.ward_metrics import (
+    estimate_blocked_network_scale,
+    estimate_exposed_population,
+    score_live_flood_risk,
+    score_sdg11,
+    summarize_ward_morphology,
+)
 
 
 router = APIRouter(prefix="/api", tags=["dashboard"])
@@ -1590,6 +1597,14 @@ def simulate_live_ingest(
     before_ids = [item.id for item in before_rank]
     boundaries = _load_json_file("ward_boundaries.json")
     boundary = boundaries.get(str(ward_id), json.loads(ward.bbox_json))
+    feature_counts = _load_json_file("ward_feature_counts.json").get(str(ward_id), {})
+    if not isinstance(feature_counts, dict):
+        feature_counts = {}
+    map_layers = _load_json_file("ward_map_layers.json")
+    layer_payload = map_layers.get(str(ward_id), {})
+    if not isinstance(layer_payload, dict):
+        layer_payload = {}
+    morphology = summarize_ward_morphology(boundary, layer_payload, feature_counts)
     centroid_lat, centroid_lon = _boundary_centroid(boundary)
     live_weather = fetch_open_meteo_current(centroid_lat, centroid_lon)
     live_rainfall_mm = _weather_rainfall_mm(live_weather)
@@ -1693,37 +1708,50 @@ def simulate_live_ingest(
         )
 
     blocked_signals = int(category_counter.get("blocked_drain", 0) + category_counter.get("flooding", 0))
-    sensor_pressure = float(
-        np.clip(payload.sensor_pulses * 0.009 + weather_pressure + rng.normal(0, 0.003), 0.0, 0.16)
-    )
-    complaint_pressure = float(np.clip(blocked_signals * 0.0042, 0.0, 0.08))
+    network_scale = max(estimate_blocked_network_scale(morphology), 1.0)
+    rainfall_pressure = float(np.clip(rainfall_for_calc / 95.0, 0.0, 1.0))
+    sensor_pressure = float(np.clip(payload.sensor_pulses / 16.0, 0.0, 1.0))
+    complaint_pressure = float(np.clip(blocked_signals / 18.0, 0.0, 1.0))
     blocked_delta = int(
         np.clip(
             round(
-                payload.sensor_pulses * (0.72 + indicator.flood_risk_index * 1.2 + weather_pressure * 2.6)
-                + blocked_signals * 0.35
-                + weather_pressure * 7.0
+                max(2.0, network_scale * 0.09)
+                * (
+                    0.44 * rainfall_pressure
+                    + 0.34 * complaint_pressure
+                    + 0.22 * sensor_pressure
+                )
             ),
             -4,
             20,
         )
     )
-    indicator.blocked_drain_count = int(np.clip(indicator.blocked_drain_count + blocked_delta, 0, 180))
-    indicator.flood_risk_index = float(
-        np.clip(indicator.flood_risk_index + sensor_pressure + complaint_pressure, 0.03, 0.98)
+    indicator.blocked_drain_count = int(
+        np.clip(indicator.blocked_drain_count + blocked_delta, 0, int(round(network_scale)))
     )
-    exposure_ratio = np.clip(
-        indicator.flood_risk_index * 0.57 + (indicator.informal_area_pct / 100.0) * 0.27,
-        0.05,
-        0.92,
+    indicator.flood_risk_index = score_live_flood_risk(
+        baseline_flood_risk=float(indicator.flood_risk_index),
+        blocked_drain_count=int(indicator.blocked_drain_count),
+        green_deficit_index=float(indicator.green_deficit_index),
+        informal_area_pct=float(indicator.informal_area_pct),
+        morphology=morphology,
+        rainfall_mm=live_rainfall_mm,
+        blocked_signals=blocked_signals,
+        sensor_pulses=payload.sensor_pulses,
     )
-    indicator.exposed_population = int(np.clip(round(ward.population * exposure_ratio), 500, ward.population))
-    indicator.sdg11_score = float(
-        np.clip(
-            indicator.sdg11_score - blocked_delta * 0.09 - (sensor_pressure + complaint_pressure) * 36.0,
-            18.0,
-            91.0,
-        )
+    indicator.exposed_population = estimate_exposed_population(
+        ward.population,
+        float(indicator.flood_risk_index),
+        int(indicator.blocked_drain_count),
+        float(indicator.informal_area_pct),
+        morphology,
+    )
+    indicator.sdg11_score = score_sdg11(
+        flood_risk_index=float(indicator.flood_risk_index),
+        green_deficit_index=float(indicator.green_deficit_index),
+        blocked_drain_count=int(indicator.blocked_drain_count),
+        informal_area_pct=float(indicator.informal_area_pct),
+        morphology=morphology,
     )
     ward.last_updated = datetime.now(UTC)
     db.commit()
@@ -1735,7 +1763,7 @@ def simulate_live_ingest(
                 records_ingested=payload.sensor_pulses,
                 note=(
                     "Rain/flood sensor pulse changed indicators "
-                    f"(weather-adjusted +{weather_pressure:.3f} risk pressure)."
+                    f"(rainfall={rainfall_for_calc:.1f}mm, network_scale={network_scale:.1f})."
                 ),
             )
         )

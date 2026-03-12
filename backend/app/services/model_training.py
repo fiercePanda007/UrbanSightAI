@@ -45,7 +45,10 @@ SEED = 42
 
 def _float(value: Any) -> float:
     try:
-        return float(value)
+        result = float(value)
+        if np.isfinite(result):
+            return result
+        return 0.0
     except Exception:
         return 0.0
 
@@ -550,9 +553,13 @@ def _train_drain_monitor_model(
         auc = float(roc_auc_score(y_test, proba))
     except Exception:
         auc = 0.5
+    if not np.isfinite(auc):
+        auc = 0.5
     try:
         pr_auc = float(average_precision_score(y_test, proba))
     except Exception:
+        pr_auc = 0.5
+    if not np.isfinite(pr_auc):
         pr_auc = 0.5
     brier = float(brier_score_loss(y_test, proba))
     ece = _ece_binary(y_test.to_numpy(), proba, bins=12)
@@ -850,6 +857,8 @@ def _train_segmentation_model(
 
 
 def _clip01(value: float) -> float:
+    if not np.isfinite(value):
+        return 0.0
     return float(np.clip(value, 0.0, 1.0))
 
 
