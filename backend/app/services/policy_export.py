@@ -19,9 +19,32 @@ def export_policy_pdf(
     output_path: Path,
     ward_name: str,
     budget_lakh: float,
+    strategy_label: str,
+    strategy_description: str,
     selected_items: list[dict[str, Any]],
     counterfactuals: list[dict[str, float]],
+    portfolio_summary: dict[str, Any] | None = None,
+    roadmap: list[dict[str, Any]] | None = None,
+    tradeoff_alerts: list[dict[str, Any]] | None = None,
 ) -> Path:
+    portfolio_summary = portfolio_summary or {}
+    roadmap = roadmap or []
+    tradeoff_alerts = tradeoff_alerts or []
+
+    def ensure_space(current_y: float, required: float = 22) -> float:
+        if current_y >= required:
+            return current_y
+        pdf.showPage()
+        pdf.setFont("Helvetica", 9)
+        return height - 40
+
+    def draw_lines(lines: list[str], current_y: float, step: float = 12) -> float:
+        for line in lines:
+            current_y = ensure_space(current_y, 70)
+            pdf.drawString(42, current_y, line[:118])
+            current_y -= step
+        return current_y
+
     pdf = canvas.Canvas(str(output_path), pagesize=A4)
     width, height = A4
     y = height - 45
@@ -38,6 +61,34 @@ def export_policy_pdf(
     y -= 22
 
     pdf.setFont("Helvetica-Bold", 12)
+    pdf.drawString(40, y, "Planning Strategy")
+    y -= 16
+    pdf.setFont("Helvetica", 9)
+    y = draw_lines(
+        [
+            f"Profile: {strategy_label}",
+            strategy_description,
+        ],
+        y,
+    )
+
+    if portfolio_summary:
+        y -= 6
+        y = ensure_space(y, 100)
+        pdf.setFont("Helvetica-Bold", 12)
+        pdf.drawString(40, y, "Portfolio Summary")
+        y -= 16
+        pdf.setFont("Helvetica", 9)
+        summary_lines = [
+            f"Selected projects: {portfolio_summary.get('selected_count', 0)} | Agencies engaged: {portfolio_summary.get('agencies_engaged', 0)}",
+            f"Budget utilization: {float(portfolio_summary.get('budget_utilization_pct', 0.0)):.1f}% | OPEX utilization: {float(portfolio_summary.get('opex_utilization_pct', 0.0)):.1f}%",
+            f"Permit share: {float(portfolio_summary.get('permit_share_pct', 0.0)):.1f}% | Climate share: {float(portfolio_summary.get('climate_share_pct', 0.0)):.1f}%",
+            f"Avg timeline: {float(portfolio_summary.get('avg_timeline_months', 0.0)):.1f} months | Critical path: {int(portfolio_summary.get('critical_path_months', 0))} months",
+            f"Readiness score: {float(portfolio_summary.get('readiness_score', 0.0)):.3f} | Delivery risk: {portfolio_summary.get('delivery_risk', '-')}",
+        ]
+        y = draw_lines(summary_lines, y)
+
+    pdf.setFont("Helvetica-Bold", 12)
     pdf.drawString(40, y, "Selected Micro-Works")
     y -= 16
     pdf.setFont("Helvetica", 9)
@@ -52,6 +103,35 @@ def export_policy_pdf(
             pdf.showPage()
             y = height - 40
             pdf.setFont("Helvetica", 9)
+
+    if roadmap:
+        y -= 10
+        y = ensure_space(y, 100)
+        pdf.setFont("Helvetica-Bold", 12)
+        pdf.drawString(40, y, "Phased Delivery Roadmap")
+        y -= 16
+        pdf.setFont("Helvetica", 9)
+        roadmap_lines = [
+            (
+                f"{step['phase']}: {step['title']} | {step['agency']} | "
+                f"M{int(step['start_month'])}-{int(step['end_month'])} | {step['delivery_status']}"
+            )
+            for step in roadmap[:8]
+        ]
+        y = draw_lines(roadmap_lines, y)
+
+    if tradeoff_alerts:
+        y -= 10
+        y = ensure_space(y, 90)
+        pdf.setFont("Helvetica-Bold", 12)
+        pdf.drawString(40, y, "Planner Alerts")
+        y -= 16
+        pdf.setFont("Helvetica", 9)
+        alert_lines = [
+            f"{alert['severity'].upper()} | {alert['topic']}: {alert['message']}"
+            for alert in tradeoff_alerts[:5]
+        ]
+        y = draw_lines(alert_lines, y)
 
     y -= 10
     pdf.setFont("Helvetica-Bold", 12)

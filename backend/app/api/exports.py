@@ -12,6 +12,7 @@ from app.api.deps import require_roles
 from app.core.config import EXPORT_DIR
 from app.db import get_db
 from app.models import User, Ward
+from app.schemas import PlanningStrategy
 from app.services.audit import log_audit_event
 from app.services.policy_export import export_policy_pdf, export_worklist_csv
 
@@ -43,12 +44,14 @@ def export_worklist(
 def export_policy_memo(
     ward_id: int,
     budget_lakh: float = Query(default=8.0, gt=0.4, le=120.0),
+    strategy: PlanningStrategy = Query(default="balanced"),
     db: Session = Depends(get_db),
     user: User = Depends(require_roles("planner")),
 ) -> FileResponse:
     scenario = run_scenario(
         ward_id=ward_id,
         budget_lakh=budget_lakh,
+        strategy=strategy,
         db=db,
         _=user,
         _emit_audit=False,
@@ -62,14 +65,23 @@ def export_policy_memo(
         output_path=output_path,
         ward_name=ward_name,
         budget_lakh=budget_lakh,
+        strategy_label=scenario.strategy_label,
+        strategy_description=scenario.strategy_description,
         selected_items=[item.model_dump() for item in scenario.selected_projects],
         counterfactuals=scenario.counterfactuals,
+        portfolio_summary=scenario.portfolio_summary,
+        roadmap=[item.model_dump() for item in scenario.implementation_roadmap],
+        tradeoff_alerts=[item.model_dump() for item in scenario.tradeoff_alerts],
     )
     log_audit_event(
         db,
         action="export_policy_memo_pdf",
         user=user,
         ward_id=ward_id,
-        details={"budget_lakh": budget_lakh, "filename": output_path.name},
+        details={
+            "budget_lakh": budget_lakh,
+            "strategy_profile": strategy,
+            "filename": output_path.name,
+        },
     )
     return FileResponse(path=output_path, filename=output_path.name, media_type="application/pdf")

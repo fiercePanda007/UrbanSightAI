@@ -24,6 +24,7 @@ from app.schemas import (
     LiveSourceEvent,
     LiveUpdateResponse,
     NotificationFeedItem,
+    PlanningStrategy,
     PublicDataSources,
     SDG11GovernanceCard,
     SDG11TargetStatus,
@@ -2435,6 +2436,7 @@ def top_worklist(
 def run_scenario(
     ward_id: int,
     budget_lakh: float = Query(default=8.0, gt=0.4, le=100.0),
+    strategy: PlanningStrategy = Query(default="balanced"),
     db: Session = Depends(get_db),
     _: User = Depends(get_current_user),
     _emit_audit: bool = True,
@@ -2444,21 +2446,34 @@ def run_scenario(
 
     if not item_dicts:
         raise HTTPException(status_code=404, detail="No candidate projects found for simulation.")
-    sim = simulate_policy_scenario(item_dicts, budget_lakh)
+    sim = simulate_policy_scenario(item_dicts, budget_lakh, strategy=strategy)
     selected_dicts = sim["selected_projects"]
-    counterfactuals = build_counterfactuals(item_dicts, budget_lakh)
+    counterfactuals = build_counterfactuals(item_dicts, budget_lakh, strategy=strategy)
     result = ScenarioResult(
         ward_id=ward_id,
         budget_lakh=budget_lakh,
+        strategy_profile=str(sim["strategy_profile"]),
+        strategy_label=str(sim["strategy_label"]),
+        strategy_description=str(sim["strategy_description"]),
         selected_projects=[TopWorkItem(**item) for item in selected_dicts],
         used_budget_lakh=float(sim["used_budget_lakh"]),
         remaining_budget_lakh=float(sim["remaining_budget_lakh"]),
         impacted_households=int(sim["impacted_households"]),
         estimated_sdg11_gain=float(sim["estimated_sdg11_gain"]),
         selection_method=str(sim["selection_method"]),
-        decision_basis={**sim["decision_basis"], "budget_lakh": float(budget_lakh)},
+        decision_basis={
+            **sim["decision_basis"],
+            "budget_lakh": float(budget_lakh),
+            "strategy_profile": str(strategy),
+        },
+        portfolio_summary=sim["portfolio_summary"],
         selected_reasoning=sim["selected_reasoning"],
+        agency_load=sim["agency_load"],
+        implementation_roadmap=sim["implementation_roadmap"],
+        tradeoff_alerts=sim["tradeoff_alerts"],
+        deferred_projects=sim["deferred_projects"],
         counterfactuals=counterfactuals,
+        strategy_comparison=sim["strategy_comparison"],
     )
     if _emit_audit:
         log_audit_event(
@@ -2468,6 +2483,7 @@ def run_scenario(
             ward_id=ward_id,
             details={
                 "budget_lakh": budget_lakh,
+                "strategy_profile": strategy,
                 "selected_projects": len(result.selected_projects),
                 "impacted_households": result.impacted_households,
             },

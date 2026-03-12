@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 
 Role = Literal["planner", "enumerator", "viewer"]
 Severity = Literal["low", "medium", "high", "critical"]
+PlanningStrategy = Literal["balanced", "climate_resilience", "equity_first", "fast_delivery"]
 
 
 class UserRegister(BaseModel):
@@ -305,9 +306,63 @@ class ScenarioRequest(BaseModel):
     budget_lakh: float = Field(gt=0)
 
 
+class ScenarioAgencyLoad(BaseModel):
+    agency: str
+    projects: int
+    budget_lakh: float
+    opex_lakh: float
+    avg_timeline_months: float
+    permit_projects: int
+    share_pct: float
+
+
+class ScenarioRoadmapItem(BaseModel):
+    intervention_id: int
+    title: str
+    category: str
+    agency: str
+    phase: str
+    start_month: int
+    end_month: int
+    dependency: str
+    delivery_status: Literal["ready", "permit_gating", "dependency_gating", "capacity_queued"]
+
+
+class ScenarioTradeoffAlert(BaseModel):
+    severity: Literal["info", "warning", "critical"]
+    topic: str
+    message: str
+
+
+class ScenarioDeferredProject(BaseModel):
+    intervention_id: int
+    title: str
+    category: str
+    agency: str
+    estimated_cost_lakh: float
+    utility_density: float
+    primary_constraint: str
+    action_hint: str
+
+
+class StrategyComparisonItem(BaseModel):
+    strategy: PlanningStrategy
+    label: str
+    selected_projects: int
+    used_budget_lakh: float
+    impacted_households: int
+    estimated_sdg11_gain: float
+    avg_timeline_months: float
+    permit_share_pct: float
+    readiness_score: float
+
+
 class ScenarioResult(BaseModel):
     ward_id: int
     budget_lakh: float
+    strategy_profile: PlanningStrategy
+    strategy_label: str
+    strategy_description: str
     selected_projects: list[TopWorkItem]
     used_budget_lakh: float
     remaining_budget_lakh: float
@@ -315,8 +370,14 @@ class ScenarioResult(BaseModel):
     estimated_sdg11_gain: float
     selection_method: str
     decision_basis: dict[str, float | int | str]
+    portfolio_summary: dict[str, float | int | str]
     selected_reasoning: list[dict[str, object]]
+    agency_load: list[ScenarioAgencyLoad]
+    implementation_roadmap: list[ScenarioRoadmapItem]
+    tradeoff_alerts: list[ScenarioTradeoffAlert]
+    deferred_projects: list[ScenarioDeferredProject]
     counterfactuals: list[dict[str, float]]
+    strategy_comparison: list[StrategyComparisonItem]
 
 
 class CitizenReportRequest(BaseModel):

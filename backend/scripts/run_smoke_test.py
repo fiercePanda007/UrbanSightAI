@@ -86,13 +86,17 @@ def main() -> None:
         assert worklist.status_code == 200, worklist.text
 
         scenario = client.get(
-            f"/api/wards/{ward_id}/scenario?budget_lakh=9.2",
+            f"/api/wards/{ward_id}/scenario?budget_lakh=9.2&strategy=climate_resilience",
             headers=headers,
         )
         assert scenario.status_code == 200, scenario.text
         scenario_body = scenario.json()
         assert "decision_basis" in scenario_body
         assert "selected_reasoning" in scenario_body
+        assert scenario_body["strategy_profile"] == "climate_resilience"
+        assert scenario_body["portfolio_summary"]["selected_count"] >= 1
+        assert len(scenario_body["implementation_roadmap"]) >= 1
+        assert len(scenario_body["strategy_comparison"]) == 4
 
         classify = client.post(
             "/api/reports/classify",
@@ -151,7 +155,10 @@ def main() -> None:
         assert csv_export.status_code == 200, csv_export.text
 
         pdf_export = client.get(
-            f"/api/exports/wards/{ward_id}/policy-memo.pdf?budget_lakh=9.2",
+            (
+                f"/api/exports/wards/{ward_id}/policy-memo.pdf?"
+                "budget_lakh=9.2&strategy=climate_resilience"
+            ),
             headers=headers,
         )
         assert pdf_export.status_code == 200, pdf_export.text

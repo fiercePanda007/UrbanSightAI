@@ -57,6 +57,29 @@ const DASHBOARD_SUBSECTIONS = [
   },
 ]
 
+const PLANNING_STRATEGIES = [
+  {
+    id: 'balanced',
+    label: 'Balanced',
+    description: 'Steady portfolio across impact, equity, urgency, and readiness.',
+  },
+  {
+    id: 'climate_resilience',
+    label: 'Climate',
+    description: 'Favors flood, drainage, water, and green resilience actions.',
+  },
+  {
+    id: 'equity_first',
+    label: 'Equity',
+    description: 'Pushes high-need, high-beneficiary work to the front.',
+  },
+  {
+    id: 'fast_delivery',
+    label: 'Fast Delivery',
+    description: 'Biases toward permit-light, ready-to-move projects.',
+  },
+]
+
 function App() {
   const [token, setToken] = useState('')
   const [user, setUser] = useState(null)
@@ -87,6 +110,7 @@ function App() {
   const [scenario, setScenario] = useState(null)
   const [reports, setReports] = useState([])
   const [budget, setBudget] = useState(9)
+  const [planningStrategy, setPlanningStrategy] = useState('balanced')
   const [groundMode, setGroundMode] = useState('satellite-sim')
   const [activeSubsection, setActiveSubsection] = useState('overview')
   const [reportText, setReportText] = useState('')
@@ -136,7 +160,11 @@ function App() {
     })
   })
 
-  async function loadWardData(wardId, currentBudget = budget) {
+  async function loadWardData(
+    wardId,
+    currentBudget = budget,
+    currentStrategy = planningStrategy
+  ) {
     if (!wardId) {
       return
     }
@@ -159,7 +187,9 @@ function App() {
           request(`/api/wards/${wardId}/digital-twin-scene`),
           request(`/api/wards/${wardId}/workflow`),
           request(`/api/wards/${wardId}/top-worklist?top_n=10`),
-          request(`/api/wards/${wardId}/scenario?budget_lakh=${currentBudget}`),
+          request(
+            `/api/wards/${wardId}/scenario?budget_lakh=${currentBudget}&strategy=${currentStrategy}`
+          ),
           request(`/api/reports?ward_id=${wardId}&limit=12`),
           request(`/api/wards/${wardId}/sdg11-card`),
           request(`/api/wards/${wardId}/interagency-packet`),
@@ -185,8 +215,8 @@ function App() {
     })
   }
 
-  const syncWardData = useEffectEvent((wardId, currentBudget) => {
-    loadWardData(wardId, currentBudget)
+  const syncWardData = useEffectEvent((wardId, currentBudget, currentStrategy) => {
+    loadWardData(wardId, currentBudget, currentStrategy)
   })
 
   async function handleAuthSubmit(event) {
@@ -293,7 +323,7 @@ function App() {
     }
     try {
       const sim = await request(
-        `/api/wards/${selectedWard}/scenario?budget_lakh=${budget}`
+        `/api/wards/${selectedWard}/scenario?budget_lakh=${budget}&strategy=${planningStrategy}`
       )
       setScenario(sim)
     } catch (err) {
@@ -350,8 +380,8 @@ function App() {
     if (!token || !selectedWard) {
       return
     }
-    syncWardData(selectedWard, budget)
-  }, [token, selectedWard, budget])
+    syncWardData(selectedWard, budget, planningStrategy)
+  }, [token, selectedWard, budget, planningStrategy])
 
   const autoLiveTick = useEffectEvent(async () => {
     await runLiveIngest()
@@ -444,6 +474,9 @@ function App() {
   const activeSubsectionMeta =
     DASHBOARD_SUBSECTIONS.find((section) => section.id === activeSubsection) ??
     DASHBOARD_SUBSECTIONS[0]
+  const activeStrategyMeta =
+    PLANNING_STRATEGIES.find((strategy) => strategy.id === planningStrategy) ??
+    PLANNING_STRATEGIES[0]
 
   return (
     <main className="app-shell">
@@ -472,6 +505,7 @@ function App() {
               setWorklist([])
               setReports([])
               setScenario(null)
+              setPlanningStrategy('balanced')
               setActiveSubsection('overview')
             }}
           >
@@ -521,6 +555,12 @@ function App() {
             </button>
           </div>
           <TwinScene3D
+            key={
+              digitalTwinScene?.data_sources?.generated_at ??
+              digitalTwinScene?.ward?.id ??
+              selectedWard ??
+              'scene'
+            }
             data={digitalTwinScene}
             groundMode={groundMode}
           />
@@ -788,128 +828,298 @@ function App() {
       )}
 
       {activeSubsection === 'policy' && (
-        <section className="content-grid">
-          <article className="panel">
-            <h3>AI Prioritization Top-10</h3>
-            <table>
-              <thead>
-                <tr>
-                  <th>Project</th>
-                  <th>Cost (lakh)</th>
-                  <th>People</th>
-                  <th>CI</th>
-                  <th>Impact/lakh</th>
-                  <th>Score</th>
-                </tr>
-              </thead>
-              <tbody>
-                {worklist.map((item) => (
-                  <tr key={item.id}>
-                    <td>{item.title}</td>
-                    <td>{item.estimated_cost_lakh.toFixed(2)}</td>
-                    <td>{item.expected_beneficiaries}</td>
-                    <td>
-                      {item.beneficiary_ci_low} - {item.beneficiary_ci_high}
-                    </td>
-                    <td>{item.impact_per_lakh.toFixed(1)}</td>
-                    <td>{item.ranking_score.toFixed(3)}</td>
+        <>
+          <section className="content-grid">
+            <article className="panel">
+              <h3>AI Prioritization Top-10</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Project</th>
+                    <th>Cost (lakh)</th>
+                    <th>People</th>
+                    <th>CI</th>
+                    <th>Impact/lakh</th>
+                    <th>Score</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-            <div className="row-actions">
-              <button
-                disabled={user.role === 'viewer'}
-                onClick={() =>
-                  downloadExport(
-                    `/api/exports/wards/${selectedWard}/worklist.csv`,
-                    `ward_${selectedWard}_worklist.csv`
-                  )
-                }
-              >
-                Export CSV
-              </button>
-              <button
-                disabled={user.role !== 'planner'}
-                onClick={() =>
-                  downloadExport(
-                    `/api/exports/wards/${selectedWard}/policy-memo.pdf?budget_lakh=${budget}`,
-                    `ward_${selectedWard}_policy_memo.pdf`
-                  )
-                }
-              >
-                Export Policy PDF
-              </button>
-            </div>
-          </article>
+                </thead>
+                <tbody>
+                  {worklist.map((item) => (
+                    <tr key={item.id}>
+                      <td>{item.title}</td>
+                      <td>{item.estimated_cost_lakh.toFixed(2)}</td>
+                      <td>{item.expected_beneficiaries}</td>
+                      <td>
+                        {item.beneficiary_ci_low} - {item.beneficiary_ci_high}
+                      </td>
+                      <td>{item.impact_per_lakh.toFixed(1)}</td>
+                      <td>{item.ranking_score.toFixed(3)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <div className="row-actions">
+                <button
+                  disabled={user.role === 'viewer'}
+                  onClick={() =>
+                    downloadExport(
+                      `/api/exports/wards/${selectedWard}/worklist.csv`,
+                      `ward_${selectedWard}_worklist.csv`
+                    )
+                  }
+                >
+                  Export CSV
+                </button>
+                <button
+                  disabled={user.role !== 'planner'}
+                  onClick={() =>
+                    downloadExport(
+                      `/api/exports/wards/${selectedWard}/policy-memo.pdf?budget_lakh=${budget}&strategy=${planningStrategy}`,
+                      `ward_${selectedWard}_policy_memo.pdf`
+                    )
+                  }
+                >
+                  Export Policy PDF
+                </button>
+              </div>
+            </article>
 
-          <article className="panel">
-            <h3>Policy Scenario Simulator</h3>
-            <label>Budget: {budget.toFixed(1)} lakh BDT</label>
-            <input
-              type="range"
-              min="1"
-              max="20"
-              step="0.5"
-              value={budget}
-              onChange={(event) => setBudget(Number(event.target.value))}
-            />
-            <button onClick={runScenario}>Run Counterfactuals</button>
-            {scenario && (
-              <>
-                <p className="scenario-meta">
-                  Selected projects: {scenario.selected_projects.length}, Used budget:{' '}
-                  {scenario.used_budget_lakh.toFixed(2)} / {scenario.budget_lakh.toFixed(2)} lakh,
-                  Impacted households: {scenario.impacted_households}, Estimated SDG-11 gain:{' '}
-                  {scenario.estimated_sdg11_gain.toFixed(2)}
-                </p>
-                <p className="tiny-note">
-                  <strong>Selection method:</strong> {scenario.selection_method}
-                </p>
-                <div className="weight-grid">
-                  {Object.entries(scenario.decision_basis ?? {}).map(([key, value]) => (
-                    <div key={key}>
-                      <span>{key.replaceAll('_', ' ')}</span>
+            <article className="panel">
+              <h3>Planner Strategy Simulator</h3>
+              <div className="planner-toolbar">
+                <div className="strategy-pills">
+                  {PLANNING_STRATEGIES.map((strategy) => (
+                    <button
+                      key={strategy.id}
+                      type="button"
+                      className={`strategy-pill ${
+                        planningStrategy === strategy.id ? 'active' : ''
+                      }`}
+                      onClick={() => setPlanningStrategy(strategy.id)}
+                    >
+                      <strong>{strategy.label}</strong>
+                      <span>{strategy.description}</span>
+                    </button>
+                  ))}
+                </div>
+                <div className="subpanel">
+                  <label>Budget: {budget.toFixed(1)} lakh BDT</label>
+                  <input
+                    type="range"
+                    min="1"
+                    max="20"
+                    step="0.5"
+                    value={budget}
+                    onChange={(event) => setBudget(Number(event.target.value))}
+                  />
+                  <div className="row-actions">
+                    <button onClick={runScenario}>Refresh Scenario</button>
+                    <span className="pill-note">
+                      Active strategy: {scenario?.strategy_label ?? activeStrategyMeta.label}
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <p className="tiny-note scenario-description">
+                {scenario?.strategy_description ?? activeStrategyMeta.description}
+              </p>
+              {scenario && (
+                <>
+                  <p className="scenario-meta">
+                    Selected projects: {scenario.selected_projects.length}, Used budget:{' '}
+                    {scenario.used_budget_lakh.toFixed(2)} / {scenario.budget_lakh.toFixed(2)} lakh,
+                    Impacted households: {scenario.impacted_households}, Estimated SDG-11 gain:{' '}
+                    {scenario.estimated_sdg11_gain.toFixed(2)}
+                  </p>
+                  <div className="summary-strip">
+                    <div className="summary-card">
+                      <span>Budget Utilization</span>
                       <strong>
-                        {typeof value === 'number' ? value.toFixed(3) : String(value)}
+                        {Number(
+                          scenario.portfolio_summary?.budget_utilization_pct ?? 0
+                        ).toFixed(1)}
+                        %
                       </strong>
+                    </div>
+                    <div className="summary-card">
+                      <span>Permit Share</span>
+                      <strong>
+                        {Number(
+                          scenario.portfolio_summary?.permit_share_pct ?? 0
+                        ).toFixed(1)}
+                        %
+                      </strong>
+                    </div>
+                    <div className="summary-card">
+                      <span>Climate Share</span>
+                      <strong>
+                        {Number(
+                          scenario.portfolio_summary?.climate_share_pct ?? 0
+                        ).toFixed(1)}
+                        %
+                      </strong>
+                    </div>
+                    <div className="summary-card">
+                      <span>Critical Path</span>
+                      <strong>{scenario.portfolio_summary?.critical_path_months ?? 0} mo</strong>
+                    </div>
+                    <div className="summary-card">
+                      <span>Readiness</span>
+                      <strong>
+                        {Number(scenario.portfolio_summary?.readiness_score ?? 0).toFixed(3)}
+                      </strong>
+                    </div>
+                    <div className="summary-card">
+                      <span>Delivery Risk</span>
+                      <strong>{String(scenario.portfolio_summary?.delivery_risk ?? '-')}</strong>
+                    </div>
+                  </div>
+                  <div className="weight-grid">
+                    {[
+                      ['strategy label', scenario.strategy_label],
+                      ['reserve lakh', scenario.decision_basis?.reserve_lakh],
+                      ['opex cap lakh', scenario.decision_basis?.opex_cap_lakh],
+                      ['agency capacity', scenario.decision_basis?.agency_capacity_per_agency],
+                      ['permit share cap', scenario.decision_basis?.permit_share_cap],
+                      ['timeline months', scenario.decision_basis?.target_timeline_months],
+                    ].map(([key, value]) => (
+                      <div key={key}>
+                        <span>{key}</span>
+                        <strong>
+                          {typeof value === 'number' ? value.toFixed(3) : String(value)}
+                        </strong>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="reasoning-list">
+                    {(scenario.selected_reasoning ?? []).map((item) => (
+                      <article key={item.intervention_id} className="reasoning-item">
+                        <strong>{item.title}</strong>
+                        <p>
+                          Cost {Number(item.estimated_cost_lakh).toFixed(2)} lakh | Beneficiaries{' '}
+                          {item.expected_beneficiaries} (CI {item.beneficiary_ci_low} -{' '}
+                          {item.beneficiary_ci_high})
+                        </p>
+                        <p>
+                          Utility {Number(item.utility_score).toFixed(3)} | Utility density{' '}
+                          {Number(item.utility_density).toFixed(3)} | Readiness{' '}
+                          {Number(item.readiness_norm ?? 0).toFixed(3)}
+                        </p>
+                        <p>{(item.reasons ?? []).join(' | ')}</p>
+                      </article>
+                    ))}
+                  </div>
+                  <div className="counterfactuals">
+                    {scenario.counterfactuals.map((item) => (
+                      <div key={`${scenario.strategy_profile}-${item.budget_lakh}`}>
+                        <span>{item.budget_lakh.toFixed(1)} lakh</span>
+                        <strong>{item.impacted_households.toFixed(0)} households</strong>
+                        <p>
+                          Projects {Number(item.projects ?? 0).toFixed(0)} | Used{' '}
+                          {Number(item.used_budget_lakh ?? 0).toFixed(1)} lakh | Timeline{' '}
+                          {Number(item.avg_timeline_months ?? 0).toFixed(1)} mo
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+            </article>
+          </section>
+
+          {scenario && (
+            <section className="content-grid">
+              <article className="panel">
+                <h3>Agency Load & Execution Roadmap</h3>
+                <div className="agency-load-grid">
+                  {(scenario.agency_load ?? []).map((item) => (
+                    <div key={item.agency} className="agency-card">
+                      <strong>{item.agency}</strong>
+                      <p>
+                        {item.projects} projects | {Number(item.share_pct).toFixed(1)}% of budget
+                      </p>
+                      <p>
+                        Budget {Number(item.budget_lakh).toFixed(2)} lakh | OPEX{' '}
+                        {Number(item.opex_lakh).toFixed(2)} lakh
+                      </p>
+                      <p>
+                        Avg timeline {Number(item.avg_timeline_months).toFixed(1)} mo | Permits{' '}
+                        {item.permit_projects}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <div className="roadmap-list">
+                  {(scenario.implementation_roadmap ?? []).map((step) => (
+                    <article key={step.intervention_id} className="roadmap-item">
+                      <div className="workflow-stage-head">
+                        <strong>{step.title}</strong>
+                        <span className={`sev ${step.delivery_status}`}>{step.phase}</span>
+                      </div>
+                      <p className="roadmap-meta">
+                        {step.agency} | {step.category} | Month {step.start_month} to{' '}
+                        {step.end_month}
+                      </p>
+                      <p>{step.dependency}</p>
+                    </article>
+                  ))}
+                </div>
+              </article>
+
+              <article className="panel">
+                <h3>Planner Alerts, Deferred Options & Strategy Compare</h3>
+                <div className="alert-list">
+                  {(scenario.tradeoff_alerts ?? []).map((alert, index) => (
+                    <div key={`${alert.topic}-${index}`} className={`alert-item ${alert.severity}`}>
+                      <strong>{alert.topic}</strong>
+                      <p>{alert.message}</p>
                     </div>
                   ))}
                 </div>
                 <div className="reasoning-list">
-                  {(scenario.selected_reasoning ?? []).map((item) => (
+                  {(scenario.deferred_projects ?? []).map((item) => (
                     <article key={item.intervention_id} className="reasoning-item">
                       <strong>{item.title}</strong>
                       <p>
-                        Cost {Number(item.estimated_cost_lakh).toFixed(2)} lakh | Beneficiaries{' '}
-                        {item.expected_beneficiaries} (CI {item.beneficiary_ci_low} -{' '}
-                        {item.beneficiary_ci_high})
+                        {item.category} | {item.agency} | Cost{' '}
+                        {Number(item.estimated_cost_lakh).toFixed(2)} lakh
                       </p>
                       <p>
-                        Utility {Number(item.utility_score).toFixed(3)} | Utility density{' '}
-                        {Number(item.utility_density).toFixed(3)} | Impact/lakh{' '}
-                        {Number(item.impact_per_lakh).toFixed(1)}
+                        Utility density {Number(item.utility_density).toFixed(3)} | Constraint:{' '}
+                        {item.primary_constraint}
                       </p>
-                      <p>{(item.reasons ?? []).join(' | ')}</p>
+                      <p>{item.action_hint}</p>
                     </article>
                   ))}
                 </div>
-                <div className="counterfactuals">
-                  {scenario.counterfactuals.map((item) => (
-                    <div key={item.budget_lakh}>
-                      <span>{item.budget_lakh.toFixed(1)} lakh</span>
-                      <strong>{item.impacted_households.toFixed(0)} households</strong>
+                <div className="compare-grid">
+                  {(scenario.strategy_comparison ?? []).map((item) => (
+                    <div
+                      key={item.strategy}
+                      className={`compare-card ${
+                        item.strategy === scenario.strategy_profile ? 'active' : ''
+                      }`}
+                    >
+                      <strong>{item.label}</strong>
                       <p>
-                        Projects {Number(item.projects ?? 0).toFixed(0)} | Used{' '}
-                        {Number(item.used_budget_lakh ?? 0).toFixed(1)} lakh
+                        {item.selected_projects} projects | Used{' '}
+                        {Number(item.used_budget_lakh).toFixed(2)} lakh
+                      </p>
+                      <p>
+                        HH {item.impacted_households} | SDG gain{' '}
+                        {Number(item.estimated_sdg11_gain).toFixed(2)}
+                      </p>
+                      <p>
+                        Timeline {Number(item.avg_timeline_months).toFixed(1)} mo | Permit{' '}
+                        {Number(item.permit_share_pct).toFixed(1)}%
                       </p>
                     </div>
                   ))}
                 </div>
-              </>
-            )}
-          </article>
-        </section>
+              </article>
+            </section>
+          )}
+        </>
       )}
 
       {activeSubsection === 'citizen' && (

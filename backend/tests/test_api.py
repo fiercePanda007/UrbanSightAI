@@ -74,7 +74,7 @@ def test_core_flow() -> None:
         assert len(top.json()["items"]) >= 3
 
         scenario = client.get(
-            f"/api/wards/{ward_id}/scenario?budget_lakh=9.2",
+            f"/api/wards/{ward_id}/scenario?budget_lakh=9.2&strategy=equity_first",
             headers=headers,
         )
         assert scenario.status_code == 200
@@ -82,6 +82,19 @@ def test_core_flow() -> None:
         assert "selection_method" in scenario_body
         assert "decision_basis" in scenario_body
         assert "selected_reasoning" in scenario_body
+        assert scenario_body["strategy_profile"] == "equity_first"
+        assert scenario_body["strategy_label"]
+        assert "portfolio_summary" in scenario_body
+        assert "agency_load" in scenario_body
+        assert "implementation_roadmap" in scenario_body
+        assert "tradeoff_alerts" in scenario_body
+        assert "deferred_projects" in scenario_body
+        assert "strategy_comparison" in scenario_body
+        assert len(scenario_body["strategy_comparison"]) == 4
+        assert any(
+            item["strategy"] == "equity_first"
+            for item in scenario_body["strategy_comparison"]
+        )
 
         odk = client.post(
             "/api/reports/odk-submit",

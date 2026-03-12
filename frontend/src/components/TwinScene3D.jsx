@@ -412,10 +412,6 @@ function TwinScene3D({ data, groundMode = 'satellite-sim' }) {
   const [selectedInspector, setSelectedInspector] = useState(null)
 
   useEffect(() => {
-    setSelectedInspector(null)
-  }, [data])
-
-  useEffect(() => {
     const onFullscreenChange = () => {
       setIsFullscreen(document.fullscreenElement === stageRef.current)
       window.dispatchEvent(new Event('resize'))

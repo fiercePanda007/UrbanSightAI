@@ -676,6 +676,98 @@
   color: rgba(219, 238, 251, 0.72);
 }
 
+.planner-toolbar {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.strategy-pills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.strategy-pill {
+  text-align: left;
+  border: 1px solid rgba(173, 214, 238, 0.2);
+  border-radius: 12px;
+  background: rgba(3, 12, 19, 0.5);
+  padding: 0.6rem 0.7rem;
+}
+
+.strategy-pill strong {
+  display: block;
+  margin-bottom: 0.18rem;
+  font-size: 0.86rem;
+}
+
+.strategy-pill span {
+  display: block;
+  font-size: 0.76rem;
+  color: rgba(219, 238, 251, 0.76);
+  line-height: 1.35;
+}
+
+.strategy-pill.active {
+  border-color: rgba(129, 216, 181, 0.8);
+  background: linear-gradient(140deg, rgba(56, 118, 97, 0.42), rgba(26, 79, 115, 0.44));
+}
+
+.pill-note {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(173, 214, 238, 0.2);
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  background: rgba(3, 12, 19, 0.5);
+  font-size: 0.78rem;
+  color: rgba(226, 244, 255, 0.84);
+}
+
+.scenario-description {
+  margin-top: 0.65rem;
+}
+
+.summary-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.summary-card,
+.agency-card,
+.compare-card,
+.alert-item,
+.roadmap-item {
+  border: 1px solid rgba(173, 214, 238, 0.2);
+  border-radius: 10px;
+  background: rgba(3, 12, 19, 0.5);
+  padding: 0.55rem 0.65rem;
+}
+
+.summary-card span,
+.agency-card p,
+.compare-card p,
+.roadmap-item p,
+.alert-item p {
+  color: rgba(225, 242, 253, 0.82);
+}
+
+.summary-card span {
+  display: block;
+  font-size: 0.72rem;
+  color: rgba(219, 238, 251, 0.72);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.summary-card strong {
+  display: block;
+  margin-top: 0.18rem;
+  font-size: 0.92rem;
+}
+
 .scenario-meta {
   margin-bottom: 0.4rem;
 }
@@ -814,6 +906,76 @@
 
 .workflow-candidates {
   max-height: 420px;
+}
+
+.agency-load-grid {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.agency-card strong,
+.compare-card strong,
+.alert-item strong,
+.roadmap-item strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.agency-card p,
+.compare-card p,
+.roadmap-item p,
+.alert-item p {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+}
+
+.roadmap-list,
+.alert-list,
+.compare-grid {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+
+.roadmap-meta {
+  font-size: 0.78rem;
+}
+
+.workflow-stage-head .sev.ready {
+  background: rgba(94, 201, 164, 0.24);
+}
+
+.workflow-stage-head .sev.permit_gating,
+.workflow-stage-head .sev.dependency_gating {
+  background: rgba(247, 196, 90, 0.26);
+}
+
+.workflow-stage-head .sev.capacity_queued {
+  background: rgba(232, 98, 98, 0.32);
+}
+
+.alert-item.info {
+  border-color: rgba(116, 190, 238, 0.28);
+}
+
+.alert-item.warning {
+  border-color: rgba(247, 196, 90, 0.38);
+  background: rgba(38, 28, 6, 0.42);
+}
+
+.alert-item.critical {
+  border-color: rgba(232, 98, 98, 0.44);
+  background: rgba(42, 10, 10, 0.42);
+}
+
+.compare-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.compare-card.active {
+  border-color: rgba(129, 216, 181, 0.8);
+  background: linear-gradient(140deg, rgba(56, 118, 97, 0.35), rgba(26, 79, 115, 0.35));
 }
 
 .auto-live-toggle {
@@ -1008,6 +1170,12 @@ textarea {
   }
 
   .counterfactuals {
+    grid-template-columns: 1fr;
+  }
+
+  .strategy-pills,
+  .summary-strip,
+  .compare-grid {
     grid-template-columns: 1fr;
   }
 
