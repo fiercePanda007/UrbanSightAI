@@ -1,0 +1,4564 @@
+{
+  "elements": [
+    {
+      "id": 1,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.78777568795041,
+          "lon": 90.49171958398227
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.718835469577527,
+          "lon": 90.51512447032735
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.85721286105539,
+          "lon": 90.3456227265351
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.774159604846517,
+          "lon": 90.50535299776972
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.864552322654166,
+          "lon": 90.40868283976546
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.810916957403165,
+          "lon": 90.33276345122083
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.826332879824413,
+          "lon": 90.47161754801706
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.89413960487898,
+          "lon": 90.49862422426443
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.738927741570393,
+          "lon": 90.4133442007454
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.730857898413507,
+          "lon": 90.45660979064849
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.89350194648684,
+          "lon": 90.38516507162763
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.79391116225516,
+          "lon": 90.35789427181685
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.795140985245187,
+          "lon": 90.36538186981016
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.787430383774463,
+          "lon": 90.48653563921157
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.762473328276407,
+          "lon": 90.48645196027904
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.777495675806033,
+          "lon": 90.37766562078605
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.72795049672186,
+          "lon": 90.35998164049502
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.857384875500426,
+          "lon": 90.4529701713184
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.856145806204392,
+          "lon": 90.41178315510766
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.72795939962553,
+          "lon": 90.34290601470718
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.794219241228625,
+          "lon": 90.43304722129623
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.826943664000115,
+          "lon": 90.4307158801316
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.76079001961252,
+          "lon": 90.32616356691358
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.742916934563905,
+          "lon": 90.40170572874491
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.746787897173068,
+          "lon": 90.33166054833781
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.758718751553335,
+          "lon": 90.45238330294538
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.85677964182128,
+          "lon": 90.45286270806547
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.862804076933205,
+          "lon": 90.35339458398154
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.71800957215513,
+          "lon": 90.46447187011928
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.73225435580672,
+          "lon": 90.42020895502067
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.839264075015546,
+          "lon": 90.4092312551148
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.760302417829575,
+          "lon": 90.44605651862378
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.71752998386322,
+          "lon": 90.3436011804241
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.88171613814152,
+          "lon": 90.45994142676214
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.893835275469545,
+          "lon": 90.47575018079316
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.789872300428758,
+          "lon": 90.37444831236903
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.880520479308768,
+          "lon": 90.41115525796671
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.76119132483013,
+          "lon": 90.43584391378837
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.871322856818473,
+          "lon": 90.47170390596703
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.78641860795502,
+          "lon": 90.44546176814049
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.829969320310962,
+          "lon": 90.33688886422797
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.70832283477238,
+          "lon": 90.4187981638489
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.728904837773207,
+          "lon": 90.3406805935445
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.734118593707375,
+          "lon": 90.50502402367536
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.769373960906968,
+          "lon": 90.43818309829628
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.891711842648288,
+          "lon": 90.41646068738858
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.716545999984486,
+          "lon": 90.41733166616763
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.887565290994996,
+          "lon": 90.4343456104752
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.753395132618376,
+          "lon": 90.38631379946851
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.78778229206101,
+          "lon": 90.32432241597606
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.87923215436795,
+          "lon": 90.34804981779972
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.721715148227087,
+          "lon": 90.45444801860796
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.831884526938378,
+          "lon": 90.46539892285737
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.72154818919118,
+          "lon": 90.50320236902752
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.707482511235234,
+          "lon": 90.43097049387829
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.86595794862648,
+          "lon": 90.48165029441286
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.89057987901395,
+          "lon": 90.37818356762801
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.75119301811352,
+          "lon": 90.50720871400979
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.708982123878464,
+          "lon": 90.40701941200061
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.87833545325098,
+          "lon": 90.46972160389139
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.878689327939572,
+          "lon": 90.42377167207728
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.854402486422195,
+          "lon": 90.45233225263355
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.718893333612304,
+          "lon": 90.4693579222698
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.887362630106754,
+          "lon": 90.36819411500113
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.86622253442498,
+          "lon": 90.35065686332489
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.819876558304166,
+          "lon": 90.4949124081675
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.76206473458002,
+          "lon": 90.47548096764822
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.800148237240467,
+          "lon": 90.34877950051025
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.74593120599977,
+          "lon": 90.34636444355729
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.724366500925704,
+          "lon": 90.42126598632412
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.81622332184418,
+          "lon": 90.35995513033201
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.84308142592316,
+          "lon": 90.4677968007831
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.724750760730068,
+          "lon": 90.5055125102013
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.760189738356186,
+          "lon": 90.4177168090703
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.891124651409392,
+          "lon": 90.3772892453764
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.70497189827725,
+          "lon": 90.43103960846535
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.72117948075015,
+          "lon": 90.34806791941277
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.893246382428636,
+          "lon": 90.43920851064686
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.86087218312259,
+          "lon": 90.41347632031105
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.703567356795396,
+          "lon": 90.34182879935314
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.85936341766503,
+          "lon": 90.36652814839329
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.82120316414,
+          "lon": 90.4935477907552
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.782514313854737,
+          "lon": 90.39483680868143
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.830386205115992,
+          "lon": 90.49349812635046
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.74956791259027,
+          "lon": 90.36733247259951
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.863313752684782,
+          "lon": 90.34105561597082
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.818886732751288,
+          "lon": 90.34923464883853
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.762066934784816,
+          "lon": 90.34877438659423
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.733106344547053,
+          "lon": 90.37694401646758
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.72309801273307,
+          "lon": 90.32422960326728
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.73492829418717,
+          "lon": 90.33067638652543
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.8361429053599,
+          "lon": 90.3987260913664
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.800905247404444,
+          "lon": 90.49500098844692
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.708695012402558,
+          "lon": 90.3562996819193
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.749877515166443,
+          "lon": 90.43424653034855
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.70985082398552,
+          "lon": 90.39472282769191
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.72033438058074,
+          "lon": 90.48669171075771
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.884968373803613,
+          "lon": 90.33982262831597
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.88053062878552,
+          "lon": 90.51591413611732
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.855895508154266,
+          "lon": 90.44849665519911
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.72691044168263,
+          "lon": 90.42721360718953
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.87151442882451,
+          "lon": 90.4125598731187
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.82791265424742,
+          "lon": 90.37329266350017
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.795575454804748,
+          "lon": 90.40337787371897
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.773502362023024,
+          "lon": 90.39327848996524
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.775892815945383,
+          "lon": 90.45714866909118
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.889771585343066,
+          "lon": 90.50326960390763
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.765672241000935,
+          "lon": 90.427086957966
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.83051746811202,
+          "lon": 90.4808783655894
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.826583525853522,
+          "lon": 90.37763112283649
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.740480918625142,
+          "lon": 90.4589596257637
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.72642056746031,
+          "lon": 90.44287594810838
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.845143125654285,
+          "lon": 90.3368986437647
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.72748158600756,
+          "lon": 90.51177604918182
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.81873640089327,
+          "lon": 90.4765248209259
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.889205412563463,
+          "lon": 90.37067667076784
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.71900983951288,
+          "lon": 90.44323314000482
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.812990122294487,
+          "lon": 90.43448610280676
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.804526355102624,
+          "lon": 90.47278467800132
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.798430643115086,
+          "lon": 90.43991868830452
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.723946717700223,
+          "lon": 90.34342071318001
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.831572657008106,
+          "lon": 90.40372166015807
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.834246282661717,
+          "lon": 90.38672755166564
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.85250642941413,
+          "lon": 90.37410698818204
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.762887996040853,
+          "lon": 90.351522329725
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.887225492675146,
+          "lon": 90.40758080743974
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.845937141735476,
+          "lon": 90.43059861305058
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.856060298781877,
+          "lon": 90.4158739128249
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.897326308984862,
+          "lon": 90.46355204720072
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.72369571544341,
+          "lon": 90.49010673583815
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.724384335667022,
+          "lon": 90.43765159999384
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.70246053717772,
+          "lon": 90.41086359236834
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.759071805068817,
+          "lon": 90.4117096163597
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.760385478288498,
+          "lon": 90.50368837910311
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.722117682199222,
+          "lon": 90.51940693156752
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.756781687572808,
+          "lon": 90.48737931593219
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.899820946094845,
+          "lon": 90.4531369472213
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.718088145396827,
+          "lon": 90.49940667977933
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.74816561160823,
+          "lon": 90.34860437503332
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.73964084544258,
+          "lon": 90.50212764542617
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.70723254209894,
+          "lon": 90.32108596682573
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.821185035529545,
+          "lon": 90.48029636217188
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.869881768584612,
+          "lon": 90.33144638803064
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.885559086034455,
+          "lon": 90.47442167982088
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.867596043731076,
+          "lon": 90.32803025990941
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.724984735861128,
+          "lon": 90.4209061980386
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.82600236891528,
+          "lon": 90.49022621995238
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.84692421838703,
+          "lon": 90.35860829817378
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.84198093945626,
+          "lon": 90.51604095697974
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.71090006299826,
+          "lon": 90.4432617939855
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.876829142273362,
+          "lon": 90.46191565702011
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.71834420116484,
+          "lon": 90.35670664577606
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.791712128491696,
+          "lon": 90.47681618966828
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.814482629991726,
+          "lon": 90.349026050933
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.760268526502944,
+          "lon": 90.4356034431615
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.82984663104906,
+          "lon": 90.5081188819391
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.801670547689387,
+          "lon": 90.40080687814815
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.723843505239547,
+          "lon": 90.34681892197455
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.760940920752166,
+          "lon": 90.40558064273627
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.826925823483652,
+          "lon": 90.40236217931711
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.74352570533939,
+          "lon": 90.4376612496818
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.70721196685547,
+          "lon": 90.40368000883137
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.74511857364084,
+          "lon": 90.43449158662442
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.840400436222072,
+          "lon": 90.44958969644024
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.763242830364806,
+          "lon": 90.47748644439719
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.786283639035975,
+          "lon": 90.4452024961882
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.80254784892135,
+          "lon": 90.46734113769644
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.884211439459037,
+          "lon": 90.42072658503662
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.859974082152767,
+          "lon": 90.38289013834883
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.798828329303483,
+          "lon": 90.34317134486705
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.868398642207893,
+          "lon": 90.33111358338137
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.76682600810031,
+          "lon": 90.35459888903831
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.848538513345016,
+          "lon": 90.32293656871201
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.87130960471491,
+          "lon": 90.3944523146383
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.820168081589014,
+          "lon": 90.34393451117298
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.891685836180194,
+          "lon": 90.51909289451672
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.762192301984154,
+          "lon": 90.45753300983321
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.77756833903273,
+          "lon": 90.44817772691722
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.741811531720447,
+          "lon": 90.42501766059344
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.733181373575306,
+          "lon": 90.48726085811005
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.81119388560569,
+          "lon": 90.48781394617635
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.728319177713754,
+          "lon": 90.40964912265086
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.716009856729237,
+          "lon": 90.47106603455894
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.79386538683808,
+          "lon": 90.35013459476264
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.88142072443124,
+          "lon": 90.32892981779484
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.758411866062904,
+          "lon": 90.4180395084803
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.79865799517013,
+          "lon": 90.33682306691136
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.868717676952507,
+          "lon": 90.44751774009569
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.83404065107027,
+          "lon": 90.4725806038079
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.773321676986523,
+          "lon": 90.42790548705233
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.868895774657435,
+          "lon": 90.41651450171746
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.870403103376233,
+          "lon": 90.4209582965807
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.817424788107395,
+          "lon": 90.49005485976674
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.799763391706296,
+          "lon": 90.42628220820092
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.779710501340308,
+          "lon": 90.50346753451034
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.735501316487394,
+          "lon": 90.38777112712191
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.704964626359715,
+          "lon": 90.5054920917008
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.761507014484156,
+          "lon": 90.43969543831155
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.75560442132016,
+          "lon": 90.46060669313978
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.896361189508507,
+          "lon": 90.4440715419316
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.8522865126368,
+          "lon": 90.50066557439281
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.892642244709876,
+          "lon": 90.47640103414763
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.722820814236727,
+          "lon": 90.46648270059875
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.810620760482255,
+          "lon": 90.45082048189647
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.896915616286325,
+          "lon": 90.37764564909757
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.849996707587053,
+          "lon": 90.3892985722626
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.708189392057143,
+          "lon": 90.47546862550583
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.897108033898984,
+          "lon": 90.41299469123872
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.78231520043881,
+          "lon": 90.478736430112
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.811092342027553,
+          "lon": 90.48041195739714
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.864516618123485,
+          "lon": 90.32739414544022
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.70973969446277,
+          "lon": 90.3418564582229
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.84265163926234,
+          "lon": 90.47474413655031
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.8478862936953,
+          "lon": 90.48017431842132
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.74690703008826,
+          "lon": 90.44437955467504
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.70090002498793,
+          "lon": 90.42292586842326
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.70592145782572,
+          "lon": 90.40027111151068
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.83432256177117,
+          "lon": 90.36753167267211
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.769606284681903,
+          "lon": 90.49066893422881
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.818064050176627,
+          "lon": 90.39938801354955
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.87731151243437,
+          "lon": 90.35751873638789
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.76838538770913,
+          "lon": 90.4635278295283
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.899748674013352,
+          "lon": 90.37927241140223
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.727364255605924,
+          "lon": 90.4349743859246
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.840176202024132,
+          "lon": 90.43904256808267
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.88305975205711,
+          "lon": 90.41938331922607
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.773075692639825,
+          "lon": 90.33343333376955
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.70353375619998,
+          "lon": 90.41065598330003
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.76865849247578,
+          "lon": 90.40407635430105
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.85039262431498,
+          "lon": 90.42817132738898
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.879399359754597,
+          "lon": 90.36701942337612
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.881812962884588,
+          "lon": 90.42590841105701
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.81814895883275,
+          "lon": 90.4506878418019
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.748274412325333,
+          "lon": 90.38449846943372
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.87486287305816,
+          "lon": 90.37664938665002
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.858394885028275,
+          "lon": 90.47676482187514
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.795251461717346,
+          "lon": 90.518940349787
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.862927688623575,
+          "lon": 90.50051079384384
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.737035868990713,
+          "lon": 90.43243414674751
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.8305844253128,
+          "lon": 90.51106988563755
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.786594498573553,
+          "lon": 90.32716855028363
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.72060053682603,
+          "lon": 90.32821581866096
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.713106086783675,
+          "lon": 90.41102356848235
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.762513989805715,
+          "lon": 90.33019209651498
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.776900875597985,
+          "lon": 90.3321056901653
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.741404108304963,
+          "lon": 90.38041431375672
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.78332192661383,
+          "lon": 90.32033214153495
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.872552912748173,
+          "lon": 90.32024661250237
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.79790040130144,
+          "lon": 90.38661883220212
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.856116227505314,
+          "lon": 90.48824074124299
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.764498088193545,
+          "lon": 90.36849657060566
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.83665167153176,
+          "lon": 90.36565057509267
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.88607692351783,
+          "lon": 90.32971385796938
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.842311608319353,
+          "lon": 90.35009080231148
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.727641074327707,
+          "lon": 90.50376463870613
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.73766439496227,
+          "lon": 90.32625670258032
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.82402985732566,
+          "lon": 90.36832778174781
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.818039076553223,
+          "lon": 90.48988706661795
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.87067389186847,
+          "lon": 90.44382381728539
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.854587477627057,
+          "lon": 90.49109830835812
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.883758736180535,
+          "lon": 90.41089148605973
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.89692990672353,
+          "lon": 90.39230721572784
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.763679823565692,
+          "lon": 90.47984270444829
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.743271139045078,
+          "lon": 90.40280521875785
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.71562167861607,
+          "lon": 90.32596695401993
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.703806829563497,
+          "lon": 90.35309755151634
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.841618247136715,
+          "lon": 90.46771607729147
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.87800389142354,
+          "lon": 90.43876610960568
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.728743732291107,
+          "lon": 90.45861908538593
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.801458540316407,
+          "lon": 90.51835489518574
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.70331596037951,
+          "lon": 90.5186169163861
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.725381995103703,
+          "lon": 90.49946043995081
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.807240082622275,
+          "lon": 90.44435840597215
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.7101039392744,
+          "lon": 90.43891352177816
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.83272420933207,
+          "lon": 90.48724903536852
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.819142754937143,
+          "lon": 90.36625610793736
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.750732901312364,
+          "lon": 90.44215402664707
+        }
+      ]
+    },
+    {
+      "id": 278,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.77923330001185,
+          "lon": 90.45552415271996
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.813387559063877,
+          "lon": 90.47168444743694
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.78385447758016,
+          "lon": 90.4229166103771
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.859205711262074,
+          "lon": 90.4240460134092
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.71881439261788,
+          "lon": 90.49793128433508
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.83651631964184,
+          "lon": 90.34987483127362
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.735688352364367,
+          "lon": 90.35990839857989
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.882516548828384,
+          "lon": 90.36242948150465
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.846698980912564,
+          "lon": 90.49567314676216
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.803403897369886,
+          "lon": 90.46834328210394
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.856592026005217,
+          "lon": 90.4339867637283
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.880794658175606,
+          "lon": 90.4931145078642
+        }
+      ]
+    },
+    {
+      "id": 290,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.719972495432145,
+          "lon": 90.36087947341628
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.704628018916388,
+          "lon": 90.51584492674145
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.843862506738162,
+          "lon": 90.4975142176976
+        }
+      ]
+    },
+    {
+      "id": 293,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.763826497719933,
+          "lon": 90.44174822577965
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.78182799552496,
+          "lon": 90.44035495117353
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.793528051325318,
+          "lon": 90.35934843615011
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.778821396518623,
+          "lon": 90.34622173860524
+        }
+      ]
+    },
+    {
+      "id": 297,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.836912414678736,
+          "lon": 90.38789555084178
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.74871934907172,
+          "lon": 90.33978490102096
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.876207210383573,
+          "lon": 90.37562267137429
+        }
+      ]
+    },
+    {
+      "id": 300,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.73715322697422,
+          "lon": 90.4244024602733
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.751887967970905,
+          "lon": 90.32903462339787
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.89186646952712,
+          "lon": 90.45050384015053
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.722138414805922,
+          "lon": 90.37048725810992
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.852960710521444,
+          "lon": 90.49534215945292
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.89691372165015,
+          "lon": 90.5164733366209
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.714364428100577,
+          "lon": 90.34755870718556
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.81057965081289,
+          "lon": 90.33939557774109
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.823351235815462,
+          "lon": 90.42847288046043
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.750651094880038,
+          "lon": 90.35206240499645
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.81684557201224,
+          "lon": 90.46702588550392
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.774250527417653,
+          "lon": 90.4009709928853
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.854470597534913,
+          "lon": 90.3613627055028
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.724131067488738,
+          "lon": 90.49922441648472
+        }
+      ]
+    },
+    {
+      "id": 314,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.75290796223026,
+          "lon": 90.48929570721359
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.782713586261995,
+          "lon": 90.40997185998881
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.842049040267195,
+          "lon": 90.49026692988043
+        }
+      ]
+    },
+    {
+      "id": 317,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.767864429147313,
+          "lon": 90.42617007885755
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.748959300310027,
+          "lon": 90.35225081257038
+        }
+      ]
+    },
+    {
+      "id": 319,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.877597765721113,
+          "lon": 90.47547174266553
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.798121583102372,
+          "lon": 90.4259491332365
+        }
+      ]
+    },
+    {
+      "id": 321,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.78691261693954,
+          "lon": 90.34635096657841
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.890449943169134,
+          "lon": 90.41640615191726
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.73271537554202,
+          "lon": 90.43088331040798
+        }
+      ]
+    },
+    {
+      "id": 324,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.75063692122532,
+          "lon": 90.32601091575224
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.88336968152584,
+          "lon": 90.38430659829646
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.793002826397853,
+          "lon": 90.40009024904904
+        }
+      ]
+    },
+    {
+      "id": 327,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.737447788923067,
+          "lon": 90.51772077970391
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.848322926546302,
+          "lon": 90.41375185940278
+        }
+      ]
+    },
+    {
+      "id": 329,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.884133171654714,
+          "lon": 90.38827741347635
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.768480735362125,
+          "lon": 90.47889140609917
+        }
+      ]
+    },
+    {
+      "id": 331,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.85016771694897,
+          "lon": 90.47872707677247
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.884756663218635,
+          "lon": 90.40759792058407
+        }
+      ]
+    },
+    {
+      "id": 333,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.70046175451735,
+          "lon": 90.51867369968222
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.71241262130803,
+          "lon": 90.41165240830729
+        }
+      ]
+    },
+    {
+      "id": 335,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.730465342031515,
+          "lon": 90.44645656260603
+        }
+      ]
+    },
+    {
+      "id": 336,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.884370490030996,
+          "lon": 90.3838312989216
+        }
+      ]
+    },
+    {
+      "id": 337,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.79221988603098,
+          "lon": 90.45199026022586
+        }
+      ]
+    },
+    {
+      "id": 338,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.7945567945518,
+          "lon": 90.51001221892489
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.735447100249853,
+          "lon": 90.45561881217596
+        }
+      ]
+    },
+    {
+      "id": 340,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.708050747987983,
+          "lon": 90.40992653768453
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.84992372378457,
+          "lon": 90.51836154329952
+        }
+      ]
+    },
+    {
+      "id": 342,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.83199914376023,
+          "lon": 90.38049605622759
+        }
+      ]
+    },
+    {
+      "id": 343,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.773267097711305,
+          "lon": 90.46770214253732
+        }
+      ]
+    },
+    {
+      "id": 344,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.8123637860126,
+          "lon": 90.4639565070043
+        }
+      ]
+    },
+    {
+      "id": 345,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.8814172653819,
+          "lon": 90.40386019758556
+        }
+      ]
+    },
+    {
+      "id": 346,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.76847248666001,
+          "lon": 90.4016313336462
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.725161403662455,
+          "lon": 90.33834473581179
+        }
+      ]
+    },
+    {
+      "id": 348,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.831103547668608,
+          "lon": 90.45258194284202
+        }
+      ]
+    },
+    {
+      "id": 349,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.765309368534353,
+          "lon": 90.35956196945183
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.872126080279223,
+          "lon": 90.36933607544522
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.725872560691656,
+          "lon": 90.37503050512034
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.756704153319845,
+          "lon": 90.45494730946984
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.740504481584836,
+          "lon": 90.42841580699015
+        }
+      ]
+    },
+    {
+      "id": 354,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.890584493697112,
+          "lon": 90.44201209657743
+        }
+      ]
+    },
+    {
+      "id": 355,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.825095631382787,
+          "lon": 90.3840982323356
+        }
+      ]
+    },
+    {
+      "id": 356,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.779935227032727,
+          "lon": 90.45708554415219
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.78001228922695,
+          "lon": 90.4950215226645
+        }
+      ]
+    },
+    {
+      "id": 358,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.788788577279195,
+          "lon": 90.50718749988714
+        }
+      ]
+    },
+    {
+      "id": 359,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.764443134764587,
+          "lon": 90.42890968040827
+        }
+      ]
+    },
+    {
+      "id": 360,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.826440500022972,
+          "lon": 90.38682225339174
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.882534367051107,
+          "lon": 90.5047748998997
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.89564088615291,
+          "lon": 90.46899830515594
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "tags": {
+        "landuse": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.852518018392526,
+          "lon": 90.41612152618846
+        }
+      ]
+    },
+    {
+      "id": 364,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.7480452552298,
+          "lon": 90.44896383887185
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.75156168194047,
+          "lon": 90.43719227481921
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.743771321758924,
+          "lon": 90.48321120335056
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.733539903935554,
+          "lon": 90.32150140655999
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.85950216713615,
+          "lon": 90.48783477324686
+        }
+      ]
+    },
+    {
+      "id": 369,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.85486718023661,
+          "lon": 90.34314083346187
+        }
+      ]
+    },
+    {
+      "id": 370,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.89972190300238,
+          "lon": 90.35851816464617
+        }
+      ]
+    },
+    {
+      "id": 371,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.784560066509357,
+          "lon": 90.44393370519397
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.896164229106606,
+          "lon": 90.33392812731827
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "tags": {
+        "waterway": "drain"
+      },
+      "geometry": [
+        {
+          "lat": 23.858147594779197,
+          "lon": 90.37412643045417
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.832690651445816,
+          "lon": 90.34236896047612
+        }
+      ]
+    },
+    {
+      "id": 375,
+      "tags": {
+        "leisure": "playground"
+      },
+      "geometry": [
+        {
+          "lat": 23.735271276001615,
+          "lon": 90.40469907893592
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.800153229816054,
+          "lon": 90.45723258312303
+        }
+      ]
+    },
+    {
+      "id": 377,
+      "tags": {
+        "building": "yes"
+      },
+      "geometry": [
+        {
+          "lat": 23.89840840110561,
+          "lon": 90.51988438184483
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.719039817392172,
+          "lon": 90.46556865979373
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "tags": {
+        "landuse": "grass"
+      },
+      "geometry": [
+        {
+          "lat": 23.763665277525803,
+          "lon": 90.41224177716751
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "tags": {
+        "highway": "residential"
+      },
+      "geometry": [
+        {
+          "lat": 23.710283830911386,
+          "lon": 90.45445288624468
+        }
+      ]
+    }
+  ]
+}

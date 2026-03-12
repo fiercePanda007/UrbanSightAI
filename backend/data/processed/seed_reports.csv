@@ -1,0 +1,449 @@
+ward_id,text,language,category,sentiment_score,priority_weight
+29,Ambulance cannot pass because road is broken,english,road_damage,-0.7349019414781006,0.2440043993230342
+111,Garbage pile has not been removed for three days,english,waste,-0.5000948592461963,0.6885637070433734
+29,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.19160101978980593,0.565700629308672
+32,Need regular waste collection in sector 5,english,waste,-0.48430571402208583,0.5968353733947757
+96,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.26084755039249885,0.4002418773873427
+35,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.6322917303612879,0.532250067756818
+32,Frequent flood around ward market,english,flooding,-0.2401625558153861,0.4537665453734234
+7,Need WASA support for pipeline leak,english,water_supply,-0.4290066889489246,0.5347003951085173
+90,Frequent flood around ward market,english,flooding,-0.2513184459506407,0.6671444484105964
+4,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.3108824449892037,0.5910470061373844
+71,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.3854384364943679,0.951387299500694
+102,Heavy rain causes waterlogging every evening,english,flooding,-0.3860911742385391,0.7131274738463513
+40,Ambulance cannot pass because road is broken,english,road_damage,-0.5511476608421775,0.8382898409943872
+38,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.24441853941799963,0.6402933324522333
+62,Water pressure is too low in the morning,english,water_supply,-0.2573786613540848,0.4038280780147407
+20,Road remains flooded for hours after rainfall,english,flooding,-0.44356235846394965,0.5841491617464027
+48,Heavy rain causes waterlogging every evening,english,flooding,-0.6718021772546187,0.5831063294997245
+31,Need urgent drain cleaning in block 10,english,blocked_drain,-0.4713966049477128,0.8814455449628714
+34,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.5917906847038076,0.7159476086155273
+27,Potholes near junction 4 damage vehicles,english,road_damage,-0.5618170624705962,0.6911547569560571
+73,Need regular waste collection in sector 10,english,waste,-0.42361538309777524,0.9036666930551225
+43,Road patch repair is needed urgently,english,road_damage,-0.4657566652684715,0.8598727822713087
+44,Garbage pile has not been removed for three days,english,waste,-0.3605794700453953,0.6734775219251004
+10,Water pressure is too low in the morning,english,water_supply,-0.47687783688498003,0.7861384886010119
+99,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.6256278308975103,0.39795293565653544
+94,Potholes near junction 10 damage vehicles,english,road_damage,-0.7492068380781542,0.5265200191837228
+2,Ambulance cannot pass because road is broken,english,road_damage,-0.6555167921818699,0.5684754255814553
+111,Frequent flood around ward market,english,flooding,-0.49121689201584906,0.7176126808955635
+76,Drain near lane 7 is clogged and overflowing,english,blocked_drain,-0.36777930479996324,0.8980902481859085
+45,Heavy rain causes waterlogging every evening,english,flooding,-0.3702920076056727,0.720400737968939
+105,Need WASA support for pipeline leak,english,water_supply,-0.762277760035313,1.0
+91,Heavy rain causes waterlogging every evening,english,flooding,-0.056357530686959534,0.49009231791560204
+90,Garbage pile has not been removed for three days,english,waste,-0.25164787191415544,0.7646384381729737
+18,Heavy rain causes waterlogging every evening,english,flooding,-0.4580780023654335,0.7427455597945425
+80,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.4356236209150956,0.7607677906656636
+103,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.45931269587430057,0.43879933658018294
+54,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.5234138895740029,0.5424083571571752
+48,Heavy rain causes waterlogging every evening,english,flooding,-0.5060762907311668,0.49805127597673027
+49,Drain near lane 1 is clogged and overflowing,english,blocked_drain,-0.6611220045437319,0.5010082697923232
+88,Ambulance cannot pass because road is broken,english,road_damage,-0.5782990443332297,0.7945413233267021
+101,Waste hotspot beside the canal is growing,english,waste,-0.5326905560689738,0.9200350166000753
+10,Water pressure is too low in the morning,english,water_supply,-0.5871144618728066,0.5829122659804309
+24,Need urgent drain cleaning in block 8,english,blocked_drain,-0.2340795733518089,0.7201282149115491
+28,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.17848330538518564,0.6051331600782479
+56,Drinking water smells bad this week,english,water_supply,-0.5691203083749106,0.5220012780598895
+52,Water pressure is too low in the morning,english,water_supply,-0.6739257678795235,0.6296267370832699
+36,Ambulance cannot pass because road is broken,english,road_damage,-0.7079390261263256,0.6858591053551558
+43,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.38285014892425107,0.3770605969336497
+58,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.5712365473406019,0.6308605043292096
+46,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.716593314963323,0.6830577900158389
+45,Water pressure is too low in the morning,english,water_supply,-0.20018657781943228,0.560768762201737
+49,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.5029646722909036,0.8408380717651804
+43,Waste hotspot beside the canal is growing,english,waste,-0.7880019786380785,0.5828882773490849
+30,Frequent flood around ward market,english,flooding,-0.4981211883494741,0.6431596159366477
+10,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.47811654325895603,0.7862038483716786
+8,Heavy rain causes waterlogging every evening,english,flooding,-0.19673984588511945,0.6163613609097797
+24,Drinking water smells bad this week,english,water_supply,-0.5511452394716553,0.5810351060493241
+4,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.5657880683607753,0.3266082874648144
+21,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.6653055553665437,0.6825508154874359
+7,Road patch repair is needed urgently,english,road_damage,-0.7762091431788565,0.538783754512497
+42,Frequent flood around ward market,english,flooding,-0.3501661917992206,0.45976080007096487
+77,Road patch repair is needed urgently,english,road_damage,-0.5732678443934837,0.30742828591447
+75,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.7110076783884486,0.5587284791663402
+91,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.57817239816726,0.2772252808555768
+37,Need WASA support for pipeline leak,english,water_supply,-0.3776547213645622,0.28222847324156747
+79,Need urgent drain cleaning in block 18,english,blocked_drain,-0.3715961084775745,0.5600674935043723
+71,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.27131173348791826,0.5036322128430017
+17,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.22465207370635137,0.6487206342676304
+50,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.3652030297971076,0.60986432357958
+4,Drinking water smells bad this week,english,water_supply,-0.3080942399491734,0.5780929841969056
+36,Need WASA support for pipeline leak,english,water_supply,-0.20941640987154858,0.34424368152359436
+62,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.3536655012120417,0.5066291332317577
+108,Potholes near junction 18 damage vehicles,english,road_damage,-0.36218464595936417,0.3889923329755279
+53,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.5577042450894593,0.4244113439413188
+57,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.6680890929174542,0.4955346058545074
+108,Waste hotspot beside the canal is growing,english,waste,-0.6420459608041597,0.6959277426173839
+100,Drinking water smells bad this week,english,water_supply,-0.061569376955495025,0.6536381457123865
+14,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.8824707403087666,0.3184599953204014
+92,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.566486708805085,0.4327612353298228
+19,Drinking water smells bad this week,english,water_supply,-0.49748256658544737,0.2757288216371269
+77,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.3744124028714818,0.3550015511328046
+40,Water pressure is too low in the morning,english,water_supply,-0.5259895648593801,0.5677014817946228
+64,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7703051030137651,0.30217246738204506
+47,Drain near lane 17 is clogged and overflowing,english,blocked_drain,-0.2006587743950441,0.7174781205311427
+65,Water pressure is too low in the morning,english,water_supply,-0.6703897252429902,0.7882061517673069
+44,Garbage pile has not been removed for three days,english,waste,-0.3783717125663951,0.5857896860292796
+36,Water pressure is too low in the morning,english,water_supply,-0.713875124111513,0.41124150969403306
+59,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.007608699379738737,0.3599437472125796
+112,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.5929423765905968,0.776427206017509
+46,Need WASA support for pipeline leak,english,water_supply,-0.42747897768518245,0.2866995734210989
+57,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.6190070294547014,0.4759137499295005
+73,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.6395825232644827,0.6028717910289184
+20,Potholes near junction 7 damage vehicles,english,road_damage,-0.4343834153822691,0.8165981767659859
+111,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.35478183788139195,0.4961059500412291
+30,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.47202467327115294,0.4221708933819439
+87,Road remains flooded for hours after rainfall,english,flooding,-0.29585693046714134,0.40070013063561005
+106,Frequent flood around ward market,english,flooding,-0.6237124116195011,0.7353400905259233
+103,Water pressure is too low in the morning,english,water_supply,-0.7123814945307643,0.849474858576934
+66,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.39654682075621944,0.6255452100402994
+8,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.5895099256321694,0.8360678109833712
+54,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.3731847217441885,0.7559004950383621
+32,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.7455497181963068,0.5748047296208729
+47,Heavy rain causes waterlogging every evening,english,flooding,-0.680539781811235,0.3165718426535409
+75,Waste hotspot beside the canal is growing,english,waste,-0.41101175175625965,0.4442399518852975
+31,Drinking water smells bad this week,english,water_supply,-0.5653381826556557,0.5188056096631825
+100,Need urgent drain cleaning in block 11,english,blocked_drain,-0.22751547514930254,0.6402165102788732
+101,Drain near lane 9 is clogged and overflowing,english,blocked_drain,-0.7977516155163855,0.17715548332926984
+103,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.26491100871093387,0.6128491944875001
+70,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7417364712422825,0.7830266643932715
+31,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.5051232424156997,0.62312978158339
+22,Ambulance cannot pass because road is broken,english,road_damage,-0.5231543260559911,0.7132107132227602
+67,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.548874066317879,0.7710998408602329
+100,Frequent flood around ward market,english,flooding,-0.23909388412690158,0.7908722674317935
+65,Garbage pile has not been removed for three days,english,waste,-0.4799095327972241,0.773149521342965
+61,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.5302561838519704,0.5359549336936281
+33,Need regular waste collection in sector 11,english,waste,-0.43130899509937004,1.0
+3,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.24873185848325097,0.5263199336753642
+85,Road remains flooded for hours after rainfall,english,flooding,-0.422790028860622,0.4112660711515369
+80,Need regular waste collection in sector 16,english,waste,-0.5304395540112573,0.7339975705475671
+74,Frequent flood around ward market,english,flooding,-0.2899746071140161,0.6339194071609974
+48,Road patch repair is needed urgently,english,road_damage,-0.39299158404815676,0.5168779537519661
+22,Garbage pile has not been removed for three days,english,waste,-0.5367377207824513,0.23863125963863413
+55,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.962471687133065,0.618290097385127
+26,Drinking water smells bad this week,english,water_supply,-0.49803165247143,0.6414246973728286
+108,Drain near lane 15 is clogged and overflowing,english,blocked_drain,-0.8206731036049331,0.6814882711495356
+73,Need urgent drain cleaning in block 9,english,blocked_drain,-0.3261526189746313,0.4917559870511763
+36,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.8264492637179977,0.4711155569553323
+92,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.36376973879163754,0.21248262792643907
+34,Drain near lane 6 is clogged and overflowing,english,blocked_drain,-0.49842998975056,0.5932798529661157
+62,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.2542873746082003,0.3282586909081459
+56,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.295305047444252,0.6812932785846582
+15,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.24529856293186242,0.6818150423330801
+99,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.5525259217121243,0.618444978267266
+56,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.5135899384460869,0.36224987777614986
+84,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,0.04974974700062729,0.6565370840558118
+74,Heavy rain causes waterlogging every evening,english,flooding,-0.849339172908997,0.6828843166604327
+77,Need WASA support for pipeline leak,english,water_supply,-0.43160883011204515,0.6094438761619183
+100,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7292614669619275,0.578315020989454
+29,Garbage pile has not been removed for three days,english,waste,-0.08048855358799806,0.6968467321335636
+55,Water pressure is too low in the morning,english,water_supply,-0.6303953241212693,0.5281087574499552
+92,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.4933849747000981,0.6900129593077575
+98,Waste hotspot beside the canal is growing,english,waste,-0.590904136077981,0.6760219988136728
+74,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.43421316385890874,0.8103017171034105
+18,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.6635426634950309,0.6404153677697159
+49,Ambulance cannot pass because road is broken,english,road_damage,-0.6976604272907214,0.2908711571596786
+58,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.5722850483074939,0.37084097559197665
+40,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.3186420342139845,0.4216258767001192
+78,Need regular waste collection in sector 4,english,waste,-0.7902346998514344,0.6824147538489908
+51,Road remains flooded for hours after rainfall,english,flooding,-0.5340478186218456,0.4843214072448765
+112,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-1.0,0.6031585517367073
+65,Need urgent drain cleaning in block 10,english,blocked_drain,-0.4378611474420136,0.835435034976707
+50,Garbage pile has not been removed for three days,english,waste,-0.2836955564902439,0.9829143432291478
+77,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.923722809181531,0.5858915887790493
+69,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.4164175728307336,0.6561169794768803
+37,Drinking water smells bad this week,english,water_supply,-0.24349854845006097,0.5362695186862179
+4,Need urgent drain cleaning in block 19,english,blocked_drain,-0.7299291266762133,0.5849206075205895
+4,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.6927398139541975,0.20292194807638186
+60,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.4715281237267105,1.0
+22,Heavy rain causes waterlogging every evening,english,flooding,-0.652814060114079,0.31422129263048165
+95,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.5925890815623474,0.37407223015751256
+30,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.562869951197567,0.8433674159462856
+74,Heavy rain causes waterlogging every evening,english,flooding,-0.6512754850611759,0.5515630653788787
+5,Need urgent drain cleaning in block 7,english,blocked_drain,-0.5216310889452022,0.45045639174440966
+55,Need WASA support for pipeline leak,english,water_supply,-0.7261946216698467,0.9233444988042991
+62,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.36911413812856897,0.7054774249763324
+42,Road patch repair is needed urgently,english,road_damage,-0.36212737364625214,0.7127393303918816
+36,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.7682634270718521,0.506908778536088
+72,Ambulance cannot pass because road is broken,english,road_damage,-0.4750530051057354,0.6714413490125191
+6,Road remains flooded for hours after rainfall,english,flooding,-0.72007609102405,0.6229568920073559
+32,Drain near lane 4 is clogged and overflowing,english,blocked_drain,-0.5806323597981924,0.3697993955251815
+5,Need regular waste collection in sector 17,english,waste,-0.43486885454628504,0.5762093782079237
+40,Road patch repair is needed urgently,english,road_damage,-0.5411569270787518,0.6828784431038623
+54,Need regular waste collection in sector 13,english,waste,-0.5065182919694428,0.5544403948999145
+102,Garbage pile has not been removed for three days,english,waste,-0.6171500881531994,0.3551815116888884
+13,Heavy rain causes waterlogging every evening,english,flooding,-0.5912978519795788,0.5197147216220109
+97,Drain near lane 7 is clogged and overflowing,english,blocked_drain,-0.6739535060345216,0.9422506690921547
+55,Road patch repair is needed urgently,english,road_damage,-0.04359336456785118,0.8806684718478723
+105,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.7563927482307646,0.5783698283520678
+15,Garbage pile has not been removed for three days,english,waste,-0.6817346393660308,1.0
+26,Waste hotspot beside the canal is growing,english,waste,-0.1852950547930754,0.29258574829791767
+46,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.5429258008276663,0.7239854817770088
+84,Need urgent drain cleaning in block 2,english,blocked_drain,0.2,0.673437723541343
+1,Frequent flood around ward market,english,flooding,-0.486981909164065,0.46046775748550645
+49,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.5731738711600287,0.670203403324403
+100,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.8445222992052746,0.33407136263520937
+97,Potholes near junction 13 damage vehicles,english,road_damage,-0.5719522812361606,0.49379959076349056
+9,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.5024313341013836,0.39768097510519773
+66,Need WASA support for pipeline leak,english,water_supply,-0.4426273869345024,0.23625616225755175
+25,Drinking water smells bad this week,english,water_supply,-0.4049000342026407,0.6395696762519812
+101,Heavy rain causes waterlogging every evening,english,flooding,-0.528184661340445,0.26513246944373103
+81,Need WASA support for pipeline leak,english,water_supply,-0.49698788793185916,0.6267999083299352
+59,Frequent flood around ward market,english,flooding,-0.6900654078872666,0.2494693709666554
+31,Need WASA support for pipeline leak,english,water_supply,-0.5464622807513904,0.6366695830144665
+96,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.6528129605175705,0.6549945039941842
+82,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.451746558723225,0.5590612479533197
+72,Drain near lane 13 is clogged and overflowing,english,blocked_drain,-0.6626575694239477,0.479307566074912
+94,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.2655822503733284,0.8422592180180525
+107,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.714053821184785,0.6727156318224546
+1,Road patch repair is needed urgently,english,road_damage,-0.646620897596037,0.808600641321999
+87,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.5388191930917656,0.7946202153278012
+27,Road remains flooded for hours after rainfall,english,flooding,-0.4800385954471956,0.47559837363097507
+34,Drinking water smells bad this week,english,water_supply,-0.6164293958498641,0.6549894161583476
+77,Road patch repair is needed urgently,english,road_damage,-0.6554224594584367,0.6615284516584482
+74,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.6709146836930493,0.5654722178525452
+100,Frequent flood around ward market,english,flooding,-0.18691671208543226,0.7030361756184548
+56,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.500929718592369,0.7798494827524007
+54,Need WASA support for pipeline leak,english,water_supply,-0.28088276808409207,0.4795242156016557
+1,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.9770409118995549,0.7118210237804081
+51,Ambulance cannot pass because road is broken,english,road_damage,-0.3838220211587165,0.43248297035482514
+19,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.3274223812228827,0.6511967128812813
+96,Potholes near junction 11 damage vehicles,english,road_damage,-0.8122925062396882,0.5763566208839498
+87,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.5882465041950383,0.7883508118899387
+23,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.24684157303206528,0.5331897078554003
+105,Heavy rain causes waterlogging every evening,english,flooding,-0.48805896847123226,0.5981715124444839
+52,Waste hotspot beside the canal is growing,english,waste,-0.43013346488312154,0.41582187174142127
+99,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.46723082663478577,0.5375829544728449
+93,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.5556487702519838,0.543948719189264
+89,Drinking water smells bad this week,english,water_supply,-0.6676277609903752,0.5442264170383166
+56,Road patch repair is needed urgently,english,road_damage,-0.37088118023882277,0.617515241643542
+5,Frequent flood around ward market,english,flooding,-0.6993639619100196,0.610427409307757
+111,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.6156927476346516,0.7268591545029712
+79,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.18988900479457782,0.7583722879271445
+105,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.5919266517977384,0.5772355240141583
+19,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.4420972932885246,0.6464994615568165
+111,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.45325243635175155,0.8411845388675169
+8,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.3768392112544389,0.47908130224635415
+60,Road remains flooded for hours after rainfall,english,flooding,-0.20265983044521196,0.9548811625086366
+14,Heavy rain causes waterlogging every evening,english,flooding,-0.6708043145674727,0.3157195241768308
+41,Water pressure is too low in the morning,english,water_supply,-0.41069634827963764,0.6299278030649079
+24,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.2692462626121212,0.7543447153324071
+63,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.03469655761351109,0.6579386677167128
+3,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.6374716772662289,0.6534313214903189
+82,Road patch repair is needed urgently,english,road_damage,-0.8116747222980711,0.40316693095071565
+4,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.27082865265498723,0.5388914854943424
+16,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.29997516850101963,0.5714236496429768
+89,Need urgent drain cleaning in block 17,english,blocked_drain,-0.4062628636432391,0.7957273312569612
+109,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.46313273331756183,0.42263864087240544
+68,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.36363538337789175,0.6483364925120942
+19,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.3273262055987228,0.5951493827210858
+104,Need regular waste collection in sector 6,english,waste,-0.6366784518013272,0.4974610798746759
+78,Need regular waste collection in sector 4,english,waste,-0.7205189088359248,0.2992704287773104
+81,Water pressure is too low in the morning,english,water_supply,-0.7248752643387397,0.6864149705013562
+107,Water pressure is too low in the morning,english,water_supply,-0.7050601475974841,0.7475535813950057
+45,Ambulance cannot pass because road is broken,english,road_damage,-0.5760801982580102,0.6113240229741258
+3,Drain near lane 17 is clogged and overflowing,english,blocked_drain,-0.26293612027017055,0.2291491569475363
+45,Road patch repair is needed urgently,english,road_damage,-0.452412610344067,0.49675536048271685
+47,Need urgent drain cleaning in block 4,english,blocked_drain,-0.3892577418524483,0.4680316030922776
+28,Road remains flooded for hours after rainfall,english,flooding,-0.14920564955760607,1.0
+107,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.35573049431528203,0.7699582428820505
+49,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.12039339430265994,0.795247496802244
+100,Drinking water smells bad this week,english,water_supply,-0.3614077999100272,0.3640525277426999
+75,Road patch repair is needed urgently,english,road_damage,-0.6315429594618303,0.8481863057736142
+61,Ambulance cannot pass because road is broken,english,road_damage,-0.6778746106559079,0.447436533191384
+108,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.6748581767368977,0.7677273160722916
+85,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.749550191735146,0.7777409883514808
+48,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.6857617280372533,0.5353398611513951
+43,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.24909792295556554,0.69148395687306
+26,Drain near lane 7 is clogged and overflowing,english,blocked_drain,-0.49167076709650426,1.0
+33,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.6189908616861529,0.6621610287108792
+31,Need regular waste collection in sector 18,english,waste,-1.0,0.8437203370959206
+105,Heavy rain causes waterlogging every evening,english,flooding,-0.5985477664864234,0.9528882302544563
+4,Drinking water smells bad this week,english,water_supply,-0.6220831731304811,0.20175445293044603
+43,Road remains flooded for hours after rainfall,english,flooding,-0.4435269127256176,0.739568965616914
+15,Road patch repair is needed urgently,english,road_damage,-0.3423762799834128,0.6467837227716302
+36,Need urgent drain cleaning in block 11,english,blocked_drain,-0.8111489557304943,0.3581331007740911
+33,Waste hotspot beside the canal is growing,english,waste,-0.6666610810743069,0.48769714706505424
+13,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.261281897670689,0.7792613025209616
+67,Drain near lane 10 is clogged and overflowing,english,blocked_drain,-0.4935029044080203,0.3356858057916974
+12,Need regular waste collection in sector 8,english,waste,-0.6015720651328924,0.48078621370873387
+86,Ambulance cannot pass because road is broken,english,road_damage,-0.46131103179249805,0.6647099644192639
+5,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.6051756227487184,0.44843035840935175
+89,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.8131481033606114,0.5012305150671287
+85,Need regular waste collection in sector 15,english,waste,-0.4866641045576201,0.3142727724603867
+75,Drinking water smells bad this week,english,water_supply,-0.22578112390205213,0.5185387206143739
+92,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.2818725217630127,0.5776346253242655
+71,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.113948227772871,0.8922143213794851
+29,Road patch repair is needed urgently,english,road_damage,-0.358144950571302,0.164575438927544
+79,Potholes near junction 8 damage vehicles,english,road_damage,-0.3415357440939667,0.17656173745666448
+88,Drain near lane 13 is clogged and overflowing,english,blocked_drain,-0.4553380910565823,1.0
+77,Potholes near junction 14 damage vehicles,english,road_damage,-0.6721976313101224,0.3872642717775927
+14,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.5592942833179637,0.17069948639844346
+94,Drain near lane 4 is clogged and overflowing,english,blocked_drain,-0.6159152328100386,0.4396843012097248
+82,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.6454905524373044,0.44212602075391083
+109,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.6593172847220786,0.40502170054267067
+83,Need WASA support for pipeline leak,english,water_supply,-0.6501194372336665,0.8726577747719508
+66,Road patch repair is needed urgently,english,road_damage,-0.40991366078308933,0.5963138027932087
+101,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.08912019139192662,0.6674469441671743
+104,Frequent flood around ward market,english,flooding,-0.4631427329777042,0.5886686590831494
+25,Garbage pile has not been removed for three days,english,waste,-0.6743193825983914,0.4120251949686775
+28,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.6031748279488279,1.0
+87,Drinking water smells bad this week,english,water_supply,-0.3400220115898803,0.3070756753530696
+9,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.7477206133017784,0.39121838053611313
+79,Need regular waste collection in sector 1,english,waste,-0.7880297879985405,0.7182427495658681
+95,Road patch repair is needed urgently,english,road_damage,-0.7208119293940202,0.5938975925986739
+111,Need WASA support for pipeline leak,english,water_supply,-0.6782972309991626,0.518372487092958
+19,Waste hotspot beside the canal is growing,english,waste,-0.39743912566831974,0.6908397510459584
+77,Heavy rain causes waterlogging every evening,english,flooding,-0.7335924416204641,0.8269905260853434
+61,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.4246694353719858,0.6458016470302391
+22,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.23848911392654915,0.5677834398694017
+52,Waste hotspot beside the canal is growing,english,waste,-0.49372943844499945,0.24520168404747228
+65,Frequent flood around ward market,english,flooding,-0.5638280357755889,0.22050760811638753
+89,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.1514500405815996,0.6288869110480059
+53,Ambulance cannot pass because road is broken,english,road_damage,-0.34673398849796033,0.9916631038687326
+84,Drinking water smells bad this week,english,water_supply,-0.41105409911973484,0.3850478245490442
+21,Need urgent drain cleaning in block 17,english,blocked_drain,-0.6847979401221548,0.5287978434059772
+43,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.17821741538750335,1.0
+85,Road patch repair is needed urgently,english,road_damage,-0.3865807737799383,0.5168419380249825
+67,Need WASA support for pipeline leak,english,water_supply,-0.42062798148800234,0.7869529034463627
+90,Road remains flooded for hours after rainfall,english,flooding,-0.7037395199056098,0.3795666472124926
+73,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.4519015405034906,0.22328653143808253
+103,Frequent flood around ward market,english,flooding,-0.3668102333071047,0.5232298726595355
+50,Garbage pile has not been removed for three days,english,waste,-0.49736214828102887,0.2845266597637282
+66,Drain near lane 13 is clogged and overflowing,english,blocked_drain,-0.4757093134119049,0.9611888364319997
+88,Need urgent drain cleaning in block 7,english,blocked_drain,-0.7271755416651174,0.6972558200063065
+90,Frequent flood around ward market,english,flooding,-0.3469161732783985,0.6752671921493536
+36,Heavy rain causes waterlogging every evening,english,flooding,-0.359656814841133,0.5561153013269642
+49,Need urgent drain cleaning in block 17,english,blocked_drain,-0.6578441500330651,0.6075405756434656
+101,Need regular waste collection in sector 6,english,waste,-0.14273281979896918,0.6585711477286795
+55,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.4844316394973905,0.800902804420524
+43,Ambulance cannot pass because road is broken,english,road_damage,-0.5916914147151555,0.508266497334742
+54,Frequent flood around ward market,english,flooding,-0.28560204090447117,0.3862028014150716
+30,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.5210993625006392,0.4357855707628824
+51,Need urgent drain cleaning in block 3,english,blocked_drain,-0.1105666708165512,0.6130563905982842
+101,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.4387386814812965,0.4850606204387876
+80,Ambulance cannot pass because road is broken,english,road_damage,-0.3410575014184263,0.8347220197190099
+78,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.558447465057317,1.0
+93,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.3408506230344952,0.8072583765449478
+79,Drain near lane 5 is clogged and overflowing,english,blocked_drain,-0.4449947588434347,0.8731241661075162
+5,Need regular waste collection in sector 8,english,waste,-0.7867886635217685,0.804052723494687
+13,Waste hotspot beside the canal is growing,english,waste,-0.3297341626021275,0.3800711395132087
+48,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.2763094188907146,0.551512239245129
+4,Road remains flooded for hours after rainfall,english,flooding,-0.1952024132235528,0.5815548263516866
+109,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.26770525216994934,0.7303860056563941
+36,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.7547537386870309,0.3255794014958497
+14,Need WASA support for pipeline leak,english,water_supply,-0.6484269066387364,0.6213633015653547
+27,Road remains flooded for hours after rainfall,english,flooding,-0.6741473447781668,0.7341607937633277
+62,Need WASA support for pipeline leak,english,water_supply,-0.6283239837405002,0.8861314495290932
+27,Ambulance cannot pass because road is broken,english,road_damage,-0.4575223866852188,0.9356008920547261
+32,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.5789736415248052,0.49981252607162674
+77,Water pressure is too low in the morning,english,water_supply,-0.47257082233961945,0.7657737759136134
+41,Waste hotspot beside the canal is growing,english,waste,-0.7307857481636723,0.7651270958659562
+12,Ambulance cannot pass because road is broken,english,road_damage,-0.8598211231437525,0.8253120404554599
+42,Garbage pile has not been removed for three days,english,waste,-0.818509847032461,0.6608898194924416
+11,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.20285054578524397,0.2391536289862215
+21,Road patch repair is needed urgently,english,road_damage,-0.46466343845607494,0.5843190179725397
+53,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.4572490987257554,0.8631466178392928
+112,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.7391091373137779,0.6482455744441362
+68,Road patch repair is needed urgently,english,road_damage,-0.7533171423336491,0.7084372798133474
+82,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.10090289809507558,0.36202170429204916
+56,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.22011543345645163,0.7509617878402581
+53,Need regular waste collection in sector 11,english,waste,-0.2524245082228202,0.38248105542142696
+76,Drain near lane 1 is clogged and overflowing,english,blocked_drain,-0.6612700628588489,0.7541593133839872
+51,Waste hotspot beside the canal is growing,english,waste,-0.18973799710626094,0.9694377323619529
+73,Need regular waste collection in sector 5,english,waste,-0.4829794006235872,0.4232599259903501
+103,Drain near lane 4 is clogged and overflowing,english,blocked_drain,-0.17390188119197386,0.7109726719168463
+27,Drinking water smells bad this week,english,water_supply,-0.8041893976276455,0.7616573874630198
+68,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7115610311208491,0.8207122758742585
+4,Need urgent drain cleaning in block 1,english,blocked_drain,-0.3327542529193758,0.6514084837596191
+81,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.3308158089807197,0.22802964872196213
+102,Waste hotspot beside the canal is growing,english,waste,-0.19462432206098812,0.7699491530081337
+20,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.37676282330212596,0.9370732673908397
+26,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.45767967893648065,0.19486402136837955
+53,Drain near lane 2 is clogged and overflowing,english,blocked_drain,-0.6089852669790503,0.838792271945948
+44,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.31548604770547295,0.6325577127345126
+70,Heavy rain causes waterlogging every evening,english,flooding,-0.4635828549488353,0.733439024616831
+76,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.5240791580980695,0.3958453610599463
+61,Heavy rain causes waterlogging every evening,english,flooding,-0.4924673903559275,0.5661210393522115
+101,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.506431983113827,0.6245425761964625
+107,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.6426916690003123,0.1
+51,Water pressure is too low in the morning,english,water_supply,-0.32418470531093274,0.6872488613980321
+2,Ambulance cannot pass because road is broken,english,road_damage,-0.5683654643291086,0.5893730108418438
+83,Need WASA support for pipeline leak,english,water_supply,-0.28107501928097145,0.5748692707693266
+26,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.7633241999001362,0.6279004913592491
+19,Drain near lane 16 is clogged and overflowing,english,blocked_drain,-0.6231944197494883,0.17587381084475961
+99,Road patch repair is needed urgently,english,road_damage,-0.3245723512707036,0.3801538765074063
+50,Ambulance cannot pass because road is broken,english,road_damage,-0.6190000281120517,0.7945354668575951
+8,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.5906756933010148,0.43685091045329916
+107,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.25395435614497264,0.66487340592293
+63,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.29869288975309216,0.30305514509432746
+49,আমাদের এলাকায় বৃষ্টির পরে হাঁটু পানি থাকে,bangla,flooding,-0.5622983680958167,0.7285246220573727
+112,Drain near lane 13 is clogged and overflowing,english,blocked_drain,-0.3716996778109313,0.33624478592082924
+76,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.5068830875628978,0.1
+64,Waste hotspot beside the canal is growing,english,waste,-0.5586372566452918,0.7103158607627695
+75,Ambulance cannot pass because road is broken,english,road_damage,-0.5972019232693149,0.4967086255739749
+51,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.4347144683396491,0.6712446675159743
+11,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.14939815095201603,0.9393948021007985
+34,Drinking water smells bad this week,english,water_supply,-0.15283517030027105,0.38118509056770356
+96,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7138744141925101,0.7492366035153198
+21,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.7485921169645392,0.3968808579749775
+109,Water pressure is too low in the morning,english,water_supply,-0.525359144102211,0.1
+96,Frequent flood around ward market,english,flooding,-0.9405798657394937,0.6205279716672335
+50,Frequent flood around ward market,english,flooding,-0.7602149874427131,0.5966813467710131
+68,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.43540674825764736,0.9783141849681394
+60,Potholes near junction 15 damage vehicles,english,road_damage,-0.46897804581995395,0.9437103443569256
+81,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.3986144321330089,0.5251865053181706
+10,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.5405954959460971,0.8144298589195779
+39,Waste hotspot beside the canal is growing,english,waste,-0.5613704848164521,0.446550073691821
+84,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.5371585423665726,0.5027391187618065
+96,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.6424413606642546,0.6331199242756247
+54,Ambulance cannot pass because road is broken,english,road_damage,-0.5342484826292669,0.4289548161324621
+30,Ambulance cannot pass because road is broken,english,road_damage,0.2,0.293317233508289
+82,Need urgent drain cleaning in block 1,english,blocked_drain,-0.41417537993770737,0.4878351961556602
+67,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.10592923631438889,0.4030505979722351
+91,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.6224547900568639,0.9563052883085743
+88,Potholes near junction 1 damage vehicles,english,road_damage,-0.8744714933922633,0.4677068393146461
+72,Water pressure is too low in the morning,english,water_supply,-0.06888509999981074,0.18967778640149463
+26,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.49510317232740564,0.5160506841698663
+57,মশার উপদ্রব হচ্ছে ময়লার কারণে,bangla,waste,-0.2858367307537353,0.30421405954818803
+46,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.498959927070378,0.8593936182906312
+104,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.33647418202436186,0.34857114375095977
+95,Need WASA support for pipeline leak,english,water_supply,-0.40129276279508597,0.6453918235717091
+86,Potholes near junction 15 damage vehicles,english,road_damage,-0.0528876783213717,0.6146106953164208
+36,Road remains flooded for hours after rainfall,english,flooding,-0.44542015828924797,0.9988436020090513
+28,Waste hotspot beside the canal is growing,english,waste,-0.4069456197577971,0.4720154442320317
+109,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.6530804620370712,0.5922257694472859
+69,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.5293278432217093,0.3817375217229221
+25,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.22942918823643849,0.34892600020870784
+50,Waste hotspot beside the canal is growing,english,waste,-0.2870913291888405,0.5117004718893372
+97,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.7870471854024592,0.7434937829467299
+27,Need urgent drain cleaning in block 10,english,blocked_drain,-0.6307517827633324,0.9645281743304874
+100,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.892964942064744,0.8434254631050828
+87,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.5667374922040516,0.4225889488208543
+76,Heavy rain causes waterlogging every evening,english,flooding,-0.5130473585438774,0.34026607766222344
+60,Heavy rain causes waterlogging every evening,english,flooding,-0.6097409001244445,0.6538410913712568
+109,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.5178049861966487,0.6941482475671575
+102,"পানির লাইনে সমস্যা, বিশুদ্ধ পানি পাওয়া যাচ্ছে না",bangla,water_supply,-0.5052117361363988,1.0
+73,Frequent flood around ward market,english,flooding,-0.5392927887922041,0.42278542213809744
+107,"নতুন সংযোগের আবেদন করেছি, এখনো কাজ হয়নি",bangla,water_supply,-0.27718475494053213,0.4099056064430321
+60,ডাস্টবিন না থাকায় রাস্তায় ময়লা জমছে,bangla,waste,-0.4978303664273589,0.727494314525561
+107,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.8417579069845555,0.11763434696209918
+48,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.1990179103522393,0.6525940977504251
+79,Water pressure is too low in the morning,english,water_supply,-0.41372855231663513,0.5425598609869907
+64,"পাকা রাস্তা উঠে গেছে, দ্রুত মেরামত দরকার",bangla,road_damage,-0.6128300423280963,0.6244913274911738
+14,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.265688152606551,0.4083721011483844
+13,রাস্তার গর্তে যানজট ও দুর্ঘটনা হচ্ছে,bangla,road_damage,-0.43602910764265546,0.6256760302734401
+6,Water pressure is too low in the morning,english,water_supply,-0.2966796116293417,0.9392527091060227
+22,Frequent flood around ward market,english,flooding,-0.38654194451229373,0.5707142054029729
+55,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.5194267216242442,0.3791176467870628
+105,Drain near lane 7 is clogged and overflowing,english,blocked_drain,-0.4853247842332768,0.2598946822707845
+108,Drinking water smells bad this week,english,water_supply,-0.3587743524162297,0.7533183167248843
+97,পচা আবর্জনায় ড্রেন আটকে গেছে,bangla,blocked_drain,-0.251790266812028,0.8818766250220047
+6,Potholes near junction 1 damage vehicles,english,road_damage,-0.4626060522678144,0.4518636039024636
+85,Drinking water smells bad this week,english,water_supply,-0.2703409673387923,0.6623076993028748
+102,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.8596220888291137,0.22260933888531464
+82,"ড্রেন বন্ধ হয়ে আছে, পানি নামছে না",bangla,blocked_drain,-0.6828240444067472,0.6221725871079002
+80,স্কুলের সামনে জলাবদ্ধতা খুব বেশি,bangla,flooding,-0.5925174351054612,0.9004149828171905
+39,বর্ষায় রাস্তার পাশের নালা উপচে পড়ে,bangla,blocked_drain,-0.45087952488381483,1.0
+56,Ambulance cannot pass because road is broken,english,road_damage,-0.4195228827447269,0.7001186882772206
